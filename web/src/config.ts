@@ -13,8 +13,8 @@ export const SITIO = {
 export const MENU = [
   { clave: 'archivo', texto: 'Archivo', ruta: 'archivo/', mostrar: true },
   { clave: 'participantes', texto: 'Participantes', ruta: 'participantes/', mostrar: true },
-  // Ocultar (mostrar: false) si se publica antes de tener el catálogo de temas.
-  { clave: 'temas', texto: 'Temas', ruta: 'temas/', mostrar: true },
+  // EN PAUSA hasta tener el catálogo de temas: no aparece en el menú, pero la página /temas/ sigue existiendo.
+  { clave: 'temas', texto: 'Temas', ruta: 'temas/', mostrar: false },
   { clave: 'presentacion', texto: 'Presentación', ruta: 'presentacion/', mostrar: true },
   { clave: 'creditos', texto: 'Créditos', ruta: 'creditos/', mostrar: true },
 ];

@@ -24,8 +24,8 @@ const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno
         Cada transcripción está sincronizada con su video: al hacer clic en una frase, el video se reproduce desde ese momento.
       </p>
       <p>
-        El texto completo de todas las grabaciones se puede buscar desde el <a href={enlace()}>Inicio</a>,
-        recorrer en el <a href={enlace('archivo/')}>Archivo</a> o explorar por <a href={enlace('participantes/')}>Participantes</a>.
+        El texto completo de todas las grabaciones se puede buscar desde el <a href={enlace()}>inicio</a>,
+        recorrer en el <a href={enlace('archivo/')}>archivo</a> o explorar por <a href={enlace('participantes/')}>participantes</a>.
         Cada párrafo tiene su propio enlace, de modo que se puede citar y compartir un pasaje exacto.
       </p>
       <p class="cifras">
@@ -50,8 +50,8 @@ const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno
         relevantes voces de las humanidades que cuestionan nuestra forma de habitar y coexistir en el mundo.
       </p>
       <p>
-        Las presentaciones siempre han sido gratuitas y abiertas al público. Estas reflexiones están documentadas en la
-        <a href="https://www.youtube.com/@CatedraAR">videoteca</a> y en los libros <cite>Cuadernos de la Cátedra Alfonso Reyes</cite>
+        Las presentaciones siempre han sido gratuitas y abiertas al público. Estas reflexiones están documentadas en el
+        <a href="https://www.youtube.com/@CatedraAR">canal</a> y en los libros <cite>Cuadernos de la Cátedra Alfonso Reyes</cite>
         y <cite>Reflexiones para el siglo XXI</cite>.
       </p>
       <p>
@@ -61,11 +61,11 @@ const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno
     </section>
 
     <section>
-      <h2>Cómo se hizo</h2>
+      <h2>¿Cómo se hizo?</h2>
       <p>
         Las transcripciones parten de los subtítulos automáticos de YouTube. Se depuraron con apoyo de herramientas de
         inteligencia artificial y las revisaron y corrigieron estudiantes de la Unidad de Formación
-        <em>{CURSO.unidad}</em> del {CURSO.institucion}, en {CURSO.año}. Ver <a href={enlace('creditos/')}>Créditos</a>.
+        <em>{CURSO.unidad}</em> del {CURSO.institucion}, en {CURSO.año}. Ver <a href={enlace('creditos/')}>créditos</a>.
       </p>
       <p>Al revisarlas se corrigieron la puntuación, los nombres propios y la identificación de quién habla. No se resumió ni se reescribió lo dicho, y cada grabación conserva su idioma original.</p>
       <p>
@@ -80,8 +80,8 @@ const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno
     </section>
 
     <section>
-      <h2>Cómo citar</h2>
-      <p>Sugerimos citar la grabación, la Cátedra y esta transcripción, con el minuto del pasaje:</p>
+      <h2>¿Cómo citar?</h2>
+      <p>Se sugiere citar la grabación, la Cátedra y esta transcripción, con el minuto del pasaje:</p>
       <p class="cita-formato">
         Apellido, Nombre. «Título de la grabación». Cátedra Alfonso Reyes, Tecnológico de Monterrey.
         Transcripción en <em>{SITIO.nombre}</em>, min. mm:ss. Dirección del párrafo.
