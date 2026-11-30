@@ -1,0 +1,123 @@
+---
+// INICIO: buscador arriba + descubrimiento (cita destacada, participantes, recién agregadas).
+import Base from '../layouts/Base.astro';
+import Buscador from '../components/Buscador.astro';
+import { citasCandidatas, TEMAS_PROVISIONALES } from '../lib/portada';
+import { grabaciones, participantes } from '../lib/datos';
+import { enlace } from '../config';
+
+const citas = citasCandidatas();
+const gente = participantes().slice(0, 14);
+// "Explora el archivo": todas las grabaciones; en el navegador se eligen 6 al azar en cada visita.
+const todas = grabaciones().map((g) => ({
+  id: g.id,
+  titulo: g.titulo,
+  quienes: g.invitados.slice(0, 3).join(', '),
+}));
+const MUESTRA = 6;
+// Enlace a la página de cada grabación; con tiempo, al párrafo de ese momento.
+const video = (id: string, s = 0) => `${enlace(`archivo/${id}/`)}${s ? `#t=${s}` : ''}`;
+---
+<Base>
+
+  <Buscador temas={TEMAS_PROVISIONALES} />
+
+  {citas.length > 0 && (
+    <section class="cita" aria-label="Cita destacada">
+      <blockquote>
+        <p id="cita-texto">{citas[0].texto}</p>
+        <footer>
+          — <strong id="cita-hablante">{citas[0].hablante}</strong>,{' '}
+          <a id="cita-enlace" href={video(citas[0].id, citas[0].inicio)}><cite id="cita-titulo">{citas[0].titulo}</cite></a>
+        </footer>
+      </blockquote>
+      <button class="otra" type="button" id="otra-cita">Otra cita</button>
+      <script is:inline type="application/json" id="citas-datos" set:html={JSON.stringify(citas.map((c) => ({ ...c, enlace: video(c.id, c.inicio) })))} />
+    </section>
+  )}
+
+  <div class="dos-columnas">
+    <section>
+      <h2>Participantes</h2>
+      <ul class="gente">
+        {gente.map((p) => (
+          <li><a href={enlace(`participantes/${p.slug}/`)}>{p.nombre}</a>{p.grabaciones > 1 && <span class="num"> ({p.grabaciones})</span>}</li>
+        ))}
+      </ul>
+      <p><a href={enlace('participantes/')}>Ver todos los participantes →</a></p>
+    </section>
+
+    <section>
+      <h2>Explora el archivo</h2>
+      <ul class="explora" id="explora">
+        {todas.slice(0, MUESTRA).map((g) => (
+          <li>
+            <a href={video(g.id)}>{g.titulo}</a>
+            {g.quienes && <span class="meta">{g.quienes}</span>}
+          </li>
+        ))}
+      </ul>
+      <button class="otra" type="button" id="otras-grabaciones" style="margin-top:.8rem">Otras grabaciones</button>
+      <script is:inline type="application/json" id="explora-datos" set:html={JSON.stringify(todas.map((g) => ({ ...g, enlace: video(g.id) })))} />
+      <p><a href={enlace('archivo/')}>Ver todo el archivo →</a></p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  // Cita al azar en cada visita, y botón "Otra cita".
+  const datos = JSON.parse(document.getElementById('citas-datos')?.textContent || '[]');
+  let i = Math.floor(Math.random() * datos.length);
+  const poner = () => {
+    const c = datos[i]; if (!c) return;
+    const set = (id: string, v: string) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+    set('cita-texto', c.texto); set('cita-hablante', c.hablante); set('cita-titulo', c.titulo);
+    document.getElementById('cita-enlace')?.setAttribute('href', c.enlace);
+  };
+  poner();
+  document.getElementById('otra-cita')?.addEventListener('click', () => { i = (i + 1) % datos.length; poner(); });
+
+  // Explora el archivo: 6 grabaciones al azar en cada visita, y botón "Otras grabaciones".
+  const todas = JSON.parse(document.getElementById('explora-datos')?.textContent || '[]');
+  const lista = document.getElementById('explora');
+  const elegir = () => {
+    if (!lista || !todas.length) return;
+    const barajadas = [...todas].sort(() => Math.random() - 0.5).slice(0, 6);
+    lista.replaceChildren(...barajadas.map((g) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a'); a.href = g.enlace; a.textContent = g.titulo;
+      li.append(a);
+      if (g.quienes) { const meta = document.createElement('span'); meta.className = 'meta'; meta.textContent = g.quienes; li.append(meta); }
+      return li;
+    }));
+  };
+  elegir();
+  document.getElementById('otras-grabaciones')?.addEventListener('click', elegir);
+</script>
+
+<style>
+
+  .cita { max-width: var(--lectura); margin: 2.5rem auto; padding: 1.5rem 1.75rem; border-left: 4px solid var(--azul); background: #F7F9FC; border-radius: 0 8px 8px 0; }
+  .cita blockquote { margin: 0; }
+  .cita p { font-family: var(--serif); font-size: 1.3rem; line-height: 1.55; margin: 0 0 .8rem; }
+  .cita footer { color: var(--gris); font-size: .92rem; }
+  .cita cite { font-style: italic; }
+  .otra { margin-top: .8rem; background: none; border: 1px solid #C9D2DC; border-radius: 999px; padding: .3rem .9rem; font: inherit; font-size: .88rem; color: var(--azul); cursor: pointer; }
+  .otra:hover { border-color: var(--azul); }
+
+  .dos-columnas { display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem; margin-top: 2rem; }
+  @media (max-width: 760px) { .dos-columnas { grid-template-columns: 1fr; gap: 1.5rem; } }
+  h2 { font-size: 1.15rem; border-bottom: 1px solid var(--linea); padding-bottom: .4rem; }
+
+  .gente { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.5rem; }
+  .gente li { padding: .2rem 0; break-inside: avoid; }
+  .gente a { text-decoration: none; }
+  .gente a:hover { text-decoration: underline; }
+  .num { color: var(--gris); font-size: .88rem; }
+
+  .explora { list-style: none; padding: 0; margin: 0; }
+  .explora :global(li) { padding: .6rem 0; border-bottom: 1px solid var(--linea); }
+  .explora :global(a) { text-decoration: none; font-weight: 500; }
+  .explora :global(a:hover) { text-decoration: underline; }
+  .explora :global(.meta) { display: block; color: var(--gris); font-size: .85rem; }
+</style>

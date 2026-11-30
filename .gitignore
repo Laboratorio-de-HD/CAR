@@ -1,0 +1,11 @@
+# Dependencias y resultados de compilación (se generan en cada máquina)
+web/node_modules/
+web/dist/
+web/.astro/
+# Sistema y Python
+.DS_Store
+__pycache__/
+*.pyc
+# Pruebas locales que no van al repositorio
+prueba_sync/
+prueba_sync.zip

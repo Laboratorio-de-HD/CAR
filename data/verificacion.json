@@ -1,0 +1,2629 @@
+{
+ "-KwiC5oInbo": {
+  "sha256": "06434e5de7604eab792dac06421d2f8b2630f8f588935d5d1c1714caa8a3dd77",
+  "fecha": "2026-11-29",
+  "coincidencia": 94,
+  "total": 0.98,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 0.97,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 1.02,
+   "40": 0.95,
+   "50": 0.96
+  },
+  "subtitulos": "es"
+ },
+ "-P3km_o9QJA": {
+  "sha256": "3f091e891f8539b7e76f1e6a8be870ba4c507f3a6a8e713ecf795b867028a7d8",
+  "fecha": "2026-11-29",
+  "coincidencia": 83,
+  "total": 0.95,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.98,
+   "20": 0.92,
+   "30": 0.94,
+   "40": 0.89
+  },
+  "subtitulos": "es"
+ },
+ "-rDLOh3USHI": {
+  "sha256": "5aed623e689c7d6b17edb61ec5320f82fb86136985c1ea4c887f750804e197a0",
+  "fecha": "2026-11-29",
+  "coincidencia": 77,
+  "total": 0.99,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.96,
+   "20": 0.99,
+   "30": 1.01,
+   "40": 1.0,
+   "50": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "0C_E--f14gg": {
+  "sha256": "9cc10ff5380dbe57fc089929874500dcea17199575a06d25e7e293a2f267a9dd",
+  "fecha": "2026-11-29",
+  "coincidencia": 99,
+  "total": 1.0,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.99,
+   "20": 1.04,
+   "30": 0.96,
+   "40": 1.0,
+   "50": 1.06,
+   "60": 0.95,
+   "70": 0.99,
+   "80": 0.98
+  },
+  "subtitulos": "es-orig"
+ },
+ "0K4tmA6Kz9U": {
+  "sha256": "21ea7de2393fe05c8e94367fc596f8497a2cada3ab537d23f044f7182677ee48",
+  "fecha": "2026-11-29",
+  "coincidencia": 84,
+  "total": 0.96,
+  "peor_tramo": 0.91,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.05,
+   "20": 0.95,
+   "30": 0.91,
+   "40": 0.96,
+   "50": 0.92,
+   "60": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "0OD14TiVgzM": {
+  "sha256": "1c0f6bc6b7a11dc7d356ad215f6f10ab5603759a0234b579c1b1f09daf3a29d0",
+  "fecha": "2026-11-29",
+  "coincidencia": 91,
+  "total": 0.97,
+  "peor_tramo": 0.86,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.98,
+   "20": 0.97,
+   "30": 0.96,
+   "40": 0.96,
+   "50": 0.95,
+   "60": 1.0,
+   "70": 0.86
+  },
+  "subtitulos": "es-orig"
+ },
+ "1g38S3MoU-M": {
+  "sha256": "29da5ed3471a33d377bb22fcf1d66071016b14958cc6c1d57bc0ceb4d37758f0",
+  "fecha": "2026-11-29",
+  "coincidencia": 71,
+  "total": 0.86,
+  "peor_tramo": 0.62,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.97,
+   "20": 0.93,
+   "30": 0.77,
+   "40": 0.7,
+   "50": 0.62
+  },
+  "subtitulos": "es-orig"
+ },
+ "26r-rPoL9sY": {
+  "sha256": "011966a3f45386787ef89cf74792199cb5935fa24f7e9709f1cc4bda47a62f5d",
+  "fecha": "2026-11-29",
+  "coincidencia": 80,
+  "total": 0.99,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.01,
+   "20": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "2YtGl0CmWS0": {
+  "sha256": "75105fed420b78dd1d446c5eafbf7929d7e8425326a11ec95536328f49c5be3f",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.96,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 0.97,
+   "10": 0.96,
+   "20": 0.93,
+   "30": 0.99,
+   "40": 0.95,
+   "50": 0.89
+  },
+  "subtitulos": "es-orig"
+ },
+ "2c973Ud5r0o": {
+  "sha256": "d01a46cb8aa7acfe08885c65029bf5f985f8c67846e3ff6a0984a3e55bb26bef",
+  "fecha": "2026-11-29",
+  "coincidencia": 87,
+  "total": 0.96,
+  "peor_tramo": 0.75,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.0,
+   "20": 1.0,
+   "30": 0.94,
+   "40": 0.94,
+   "50": 1.01,
+   "60": 0.9,
+   "70": 1.01,
+   "80": 0.98,
+   "90": 0.75
+  },
+  "subtitulos": "es-orig"
+ },
+ "2g31IhkfeTM": {
+  "sha256": "ee6af41f8b0463c9f54a68201bcfcf804cc999215df85671af05c255f6766b69",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.98,
+  "peor_tramo": 0.97,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.98,
+   "20": 0.97,
+   "30": 0.98,
+   "40": 0.97,
+   "50": 0.98,
+   "60": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "2m1O7_lgRsc": {
+  "sha256": "58b0a41c344dfe4bf89801f36b7d6a32413e1f19e4a11ad23ffac4985825d55c",
+  "fecha": "2026-11-29",
+  "coincidencia": 78,
+  "total": 0.97,
+  "peor_tramo": 0.88,
+  "tramos": {
+   "0": 1.05,
+   "10": 1.04,
+   "20": 0.9,
+   "30": 0.97,
+   "40": 0.88
+  },
+  "subtitulos": "es-orig"
+ },
+ "3L0pe9-BlTo": {
+  "sha256": "740d89de229502a141f7c29872dbc9520d0f37248da2805a8492711b3767c6f3",
+  "fecha": "2026-11-29",
+  "coincidencia": 90,
+  "total": 0.97,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.94,
+   "20": 0.98,
+   "30": 1.0,
+   "40": 0.94,
+   "50": 0.97,
+   "60": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "3f6NOsUII_8": {
+  "sha256": "14f239c711e7be3c7eaa45b114a7872244acdbc5a39124b4d9bc252274563c9e",
+  "fecha": "2026-11-29",
+  "coincidencia": 84,
+  "total": 0.96,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.98,
+   "20": 0.99,
+   "30": 0.95,
+   "40": 0.9,
+   "50": 0.97,
+   "60": 0.96,
+   "70": 0.96,
+   "80": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "3qx8YTyeKLk": {
+  "sha256": "b20ff374c5428c8e0fb5c2a65849e94547ac784be61b7595fdda32553420de9a",
+  "fecha": "2026-11-29",
+  "coincidencia": 84,
+  "total": 0.98,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.01,
+   "20": 0.95,
+   "30": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "4sWQs_tAPRw": {
+  "sha256": "1cdcaa9eb185e7fa62e174e7e3777a4544dca012ea33a6051a636615963e312d",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.99,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.99,
+   "20": 0.94,
+   "30": 1.05,
+   "40": 0.94,
+   "50": 0.96,
+   "60": 1.0,
+   "70": 0.98,
+   "80": 0.99,
+   "90": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "4yw_F0OQig0": {
+  "sha256": "a7f544cc2f60b7939f0a3212bfca5350b0ce8a7d2761c0f922c0dc3a44a42de6",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.99,
+  "peor_tramo": 0.91,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.01,
+   "20": 0.99,
+   "30": 0.98,
+   "40": 1.0,
+   "50": 0.91
+  },
+  "subtitulos": "es-orig"
+ },
+ "73cS5jhUA4E": {
+  "sha256": "781281c48a5b8020edd3a4b1baa4b2dc4d1b287bca1691bbbeb853c71bbb0a16",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.99,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.02,
+   "10": 1.0,
+   "20": 1.05,
+   "30": 0.94,
+   "40": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "8-U8NsoU9rY": {
+  "sha256": "ed0e14a7a21e4294246be0af922e4bc6e75a883c83181dcc556ccfceddaf44e0",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.96,
+  "peor_tramo": 0.92,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.0,
+   "20": 0.92,
+   "30": 0.94,
+   "40": 0.94,
+   "50": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "947iW3uPD4c": {
+  "sha256": "869dc2e32b6302869778244ae56ebfb4863e71afbcc5188e55c5740efe26814c",
+  "fecha": "2026-11-29",
+  "coincidencia": 82,
+  "total": 0.92,
+  "peor_tramo": 0.68,
+  "tramos": {
+   "0": 0.95,
+   "10": 0.99,
+   "20": 0.98,
+   "30": 0.85,
+   "40": 0.89,
+   "50": 0.87,
+   "60": 0.97,
+   "70": 0.68
+  },
+  "subtitulos": "es-orig"
+ },
+ "9PGBbjH52_A": {
+  "sha256": "6ee4a1aeb50843ee53f12554329e8b533da76e0ad73a794d8ab606e3770f4386",
+  "fecha": "2026-11-29",
+  "coincidencia": 76,
+  "total": 0.85,
+  "peor_tramo": 0.67,
+  "tramos": {
+   "0": 1.02,
+   "10": 1.07,
+   "20": 0.75,
+   "30": 0.79,
+   "40": 0.67,
+   "50": 0.84,
+   "60": 0.78
+  },
+  "subtitulos": "es-orig"
+ },
+ "A0a8N4T7omA": {
+  "sha256": "16e1bf0639ff9d30e117b4a90043009bb2ee0c1e27d253fd804840f619d652df",
+  "fecha": "2026-11-29",
+  "coincidencia": 74,
+  "total": 1.0,
+  "peor_tramo": 0.86,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.99,
+   "20": 0.99,
+   "30": 1.04,
+   "40": 0.96,
+   "50": 1.06,
+   "60": 0.93,
+   "70": 0.99,
+   "80": 1.05,
+   "90": 0.86
+  },
+  "subtitulos": "es-orig"
+ },
+ "AEcsl7gQchE": {
+  "sha256": "c0398312fad8c558cc2e9a3f808fe9e8ebcd5269c96dd1271a63c5826595d380",
+  "fecha": "2026-11-29",
+  "coincidencia": 96,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.01,
+   "20": 0.95,
+   "30": 0.98,
+   "40": 1.03,
+   "50": 0.96,
+   "60": 0.93
+  },
+  "subtitulos": "en-orig"
+ },
+ "AHZR1VUid_0": {
+  "sha256": "81171b9e3564039f89605871b0ad19afff538eae5beb61d1d023667b39fd1eb1",
+  "fecha": "2026-11-29",
+  "coincidencia": 75,
+  "total": 0.95,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.93,
+   "20": 0.93,
+   "30": 0.93,
+   "40": 0.96,
+   "50": 0.95,
+   "60": 0.93,
+   "70": 0.97,
+   "80": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "AJL5CWxa9dI": {
+  "sha256": "2afcf08dcd82986570428778bfced05be08d7f4b87e0850f2eb5999641bf2d21",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.98,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.03,
+   "10": 0.96,
+   "20": 0.99,
+   "30": 0.99,
+   "40": 0.97,
+   "50": 0.95,
+   "60": 0.97,
+   "70": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "AfcLr7G5Upw": {
+  "sha256": "576606a2e17648160a63102c5bebb6ea76e1ef8a7f1d5c0286fab119c036cd61",
+  "fecha": "2026-11-29",
+  "coincidencia": 80,
+  "total": 0.93,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.93,
+   "20": 0.9,
+   "30": 0.91,
+   "40": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "BMc5St80odI": {
+  "sha256": "711647df01ed4e59b130332419798c95d3234b00ee4d1d96b39fa6e0b6dabc01",
+  "fecha": "2026-11-29",
+  "coincidencia": 78,
+  "total": 0.95,
+  "peor_tramo": 0.86,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.99,
+   "20": 0.95,
+   "30": 0.91,
+   "40": 0.86
+  },
+  "subtitulos": "es-orig"
+ },
+ "C68xmLh86Ns": {
+  "sha256": "c64143ce8283c4036d67710662e361f4bef5d1fc8255b40f4797a674b42595d6",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.05,
+   "20": 0.97,
+   "30": 0.99,
+   "40": 1.04,
+   "50": 0.97,
+   "60": 1.01,
+   "70": 1.01,
+   "80": 0.99,
+   "90": 0.87
+  },
+  "subtitulos": "es-orig"
+ },
+ "CVOsT_CS1VA": {
+  "sha256": "5616d57d784149525224c1eb9693e162ad3a6bb64b3f31491e3738f26cf67489",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 0.92,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 0.95,
+   "10": 0.93,
+   "20": 0.89,
+   "30": 0.93,
+   "40": 0.87,
+   "50": 0.93,
+   "60": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "Ceg3mnyGZgs": {
+  "sha256": "b142e4101f91c00a43c12bbc29153fb5a7f52432f8df4d2e2f02bc507b8a6cee",
+  "fecha": "2026-11-29",
+  "coincidencia": 81,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.98,
+   "20": 0.95,
+   "30": 0.98,
+   "40": 1.07,
+   "50": 0.93,
+   "60": 1.03,
+   "70": 0.96,
+   "80": 1.04,
+   "90": 1.03,
+   "100": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "DCPkbWn6BdY": {
+  "sha256": "2a6ad44f4b91d64b1afdd118f1e62f993afdc49b565dc9971f2c684f09c4ee60",
+  "fecha": "2026-11-29",
+  "coincidencia": 62,
+  "total": 0.99,
+  "peor_tramo": 0.92,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 0.97,
+   "40": 1.01,
+   "50": 0.98,
+   "60": 1.0,
+   "70": 0.95,
+   "80": 1.03,
+   "90": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "E7lCYqjCAyM": {
+  "sha256": "e1fbbcef2dda24ffdd47ef60aba3bdd44377733e6365043356f727826ecfcc5d",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 1.0,
+  "peor_tramo": 0.97,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.02,
+   "20": 1.01,
+   "30": 0.99,
+   "40": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "EEHxvpA3tUU": {
+  "sha256": "ff9d3fec4f71a1a8bb4e64f4f109d6c43fa36a0a36f91d84bf89902a65cb0d55",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.95,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.94,
+   "20": 0.94,
+   "30": 0.94,
+   "40": 0.94,
+   "50": 0.95,
+   "60": 0.87
+  },
+  "subtitulos": "es-orig"
+ },
+ "EWikprD60g4": {
+  "sha256": "731f1f8639f0042321f404136bc7f9390cad58af50f16f80e4c45836dfc77a5d",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.98,
+   "20": 1.04,
+   "30": 0.93,
+   "40": 1.0,
+   "50": 1.04,
+   "60": 0.94,
+   "70": 0.99,
+   "80": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "EvpWC5Eh0y0": {
+  "sha256": "f386791936a012d6f7147b127bde0bd704e56d979802f82b5b6fb2ca8bfa9628",
+  "fecha": "2026-11-29",
+  "coincidencia": 96,
+  "total": 1.0,
+  "peor_tramo": 0.82,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.01,
+   "20": 0.99,
+   "30": 0.99,
+   "40": 0.99,
+   "50": 1.02,
+   "60": 1.01,
+   "70": 0.96,
+   "80": 1.01,
+   "90": 0.82
+  },
+  "subtitulos": "es-orig"
+ },
+ "Exmj077rRys": {
+  "sha256": "45b84e10865127e831bf342cd31b57aa8c539a7ea62817a046695cd64891fc3a",
+  "fecha": "2026-11-29",
+  "coincidencia": 91,
+  "total": 0.97,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.96,
+   "20": 0.95,
+   "30": 0.98,
+   "40": 0.96,
+   "50": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "Fgnzy7tVrFs": {
+  "sha256": "a622d5909f27546e3b5f716069bede43a47fab3bf3bd9cf46a92d6e13e7ebe8a",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.97,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.02,
+   "20": 0.98,
+   "30": 0.92,
+   "40": 1.01,
+   "50": 0.96,
+   "60": 0.97,
+   "70": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "GMajDzX-O9k": {
+  "sha256": "f7db430a62fe610c1732561460af2b2217cf93117f645ef44de9cbe2e65c80c7",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.99,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.98,
+   "20": 1.01,
+   "30": 0.99,
+   "40": 1.0,
+   "50": 0.97,
+   "60": 1.01,
+   "70": 1.02,
+   "80": 0.87
+  },
+  "subtitulos": "es-orig"
+ },
+ "H2bC4VACNV0": {
+  "sha256": "db2dc2f333833f6deec7bd75cfb061cfbaa387e70f3e77a0cbb1539782c4cd76",
+  "fecha": "2026-11-29",
+  "coincidencia": 91,
+  "total": 0.97,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.96,
+   "20": 0.96,
+   "30": 0.96,
+   "40": 0.98,
+   "50": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "HC5J59bmzQA": {
+  "sha256": "0904e97fd5328270ecb954c7e007cc3317c1b0f1137dc97b9fe2a68c52d3f865",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.98,
+   "20": 1.0,
+   "30": 1.0,
+   "40": 0.98,
+   "50": 1.01,
+   "60": 0.99,
+   "70": 1.02
+  },
+  "subtitulos": "es-orig"
+ },
+ "I-SIna0oSCQ": {
+  "sha256": "68f03beab36875a3b313aa611c360a2a08624e8cdd83dc69223721eb19fbeaf9",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 1.01,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.99,
+   "20": 1.01,
+   "30": 1.04,
+   "40": 1.0,
+   "50": 0.94
+  },
+  "subtitulos": "es-orig"
+ },
+ "I8Uri8K-VAM": {
+  "sha256": "299e76a46f9324661e854521e1b09b39ad1e610b1be90bc8aa6cfbb46ca49bae",
+  "fecha": "2026-11-29",
+  "coincidencia": 97,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.01,
+   "20": 1.0,
+   "30": 1.0,
+   "40": 0.98,
+   "50": 0.99,
+   "60": 1.01,
+   "70": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "Ii1wSgVEmqw": {
+  "sha256": "bc78e42079c187aa8f081b198bd5574fc5eba54530f575cee171465fc7bb7a94",
+  "fecha": "2026-11-29",
+  "coincidencia": 76,
+  "total": 0.94,
+  "peor_tramo": 0.83,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.97,
+   "20": 0.95,
+   "30": 1.0,
+   "40": 0.9,
+   "50": 0.83,
+   "60": 0.89
+  },
+  "subtitulos": "es-orig"
+ },
+ "KBRJ9tv9O7E": {
+  "sha256": "ccedecf4b3e86f189b33d26c315f451d5e1fc7e0126b116a56bfce9446ad974e",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.97,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 1.07,
+   "10": 0.96,
+   "20": 1.0,
+   "30": 0.92,
+   "40": 0.93,
+   "50": 1.0,
+   "60": 1.05,
+   "70": 0.91,
+   "80": 0.89
+  },
+  "subtitulos": "es-orig"
+ },
+ "KK5hvd8xnWI": {
+  "sha256": "07b33af6416588868966d2697b43d4e80a62351252b2835ef438a64d63d0db25",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.98,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.03,
+   "10": 0.98,
+   "20": 0.98,
+   "30": 0.97,
+   "40": 0.96,
+   "50": 0.99,
+   "60": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "KKhmT5Dqnmo": {
+  "sha256": "4f2b5b635e91a9de20ed06beaef90bae9a8df99ca4ca6b49c78a3dcb6a809366",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.06,
+   "20": 0.99,
+   "30": 0.97,
+   "40": 0.97,
+   "50": 0.99,
+   "60": 0.98,
+   "70": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "KpJ7ZyAm6DU": {
+  "sha256": "b8e2f00a52618ab58e96305442750962c90742a3c9db3bddcb3ebbe075491304",
+  "fecha": "2026-11-29",
+  "coincidencia": 99,
+  "total": 1.0,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.99,
+   "20": 1.06,
+   "30": 0.93,
+   "40": 1.0,
+   "50": 0.96,
+   "60": 1.04
+  },
+  "subtitulos": "es-orig"
+ },
+ "L3eXMe2P8OU": {
+  "sha256": "2e2ed7baf7351285490a9116586ac65ee22c961d5510087ee085414d3ddef8a3",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 0.98,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.95,
+   "20": 1.01,
+   "30": 0.95,
+   "40": 0.98,
+   "50": 1.01,
+   "60": 0.96,
+   "70": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "LQEbpbndA-M": {
+  "sha256": "170cb9869f96471a7edd9b509dc3359ab5233e24b03d4b0e414a2e9f6ae11597",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 1.0,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 0.96,
+   "10": 1.02,
+   "20": 1.04,
+   "30": 1.0,
+   "40": 0.95,
+   "50": 0.99,
+   "60": 1.11,
+   "70": 0.99,
+   "80": 1.03,
+   "90": 0.93,
+   "100": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "LodRNnNB6tU": {
+  "sha256": "3f63f9295b149702eee8f54c3aa08969d21d090f413ec53a0f28431aaee1b8e3",
+  "fecha": "2026-11-29",
+  "coincidencia": 80,
+  "total": 0.95,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.96,
+   "20": 0.99,
+   "30": 0.96,
+   "40": 0.92,
+   "50": 0.9,
+   "60": 0.91,
+   "70": 0.91
+  },
+  "subtitulos": "es-orig"
+ },
+ "MiL5ImLkZ7Q": {
+  "sha256": "c54b8641e3b2149fca368cb75da9c3543742961e11d6c3a71968cb3d912f59df",
+  "fecha": "2026-11-29",
+  "coincidencia": 94,
+  "total": 0.97,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 1.12,
+   "10": 0.92,
+   "20": 0.91,
+   "30": 1.04,
+   "40": 0.99,
+   "50": 0.93,
+   "60": 0.96,
+   "70": 0.97,
+   "80": 1.01,
+   "90": 1.01,
+   "100": 0.87
+  },
+  "subtitulos": "es-orig"
+ },
+ "NcJRRdAVxxA": {
+  "sha256": "1ac76932909da7574f0752c115c7743cf77d100529b9da0604a2ef189ffdc2de",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.02,
+   "20": 0.98,
+   "30": 1.01,
+   "40": 1.0,
+   "50": 0.99,
+   "60": 1.0,
+   "70": 1.0
+  },
+  "subtitulos": "es-orig"
+ },
+ "NesKLmb7_3M": {
+  "sha256": "e4e38daff02e445477e59d14c4da4cc332003d7347e9f325b77be11f2e435414",
+  "fecha": "2026-11-29",
+  "coincidencia": 94,
+  "total": 0.99,
+  "peor_tramo": 0.91,
+  "tramos": {
+   "0": 1.08,
+   "10": 1.05,
+   "20": 0.91,
+   "30": 0.99,
+   "40": 0.93,
+   "50": 1.01,
+   "60": 0.98
+  },
+  "subtitulos": "es-orig"
+ },
+ "NlO2cMBf57g": {
+  "sha256": "eabd17972e52a860376cd50e79463c7ed11f861ad3006aeb450555b9fa15ef71",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.98,
+   "20": 0.99,
+   "30": 0.99,
+   "40": 1.02,
+   "50": 0.99,
+   "60": 0.97,
+   "70": 1.01,
+   "80": 1.03,
+   "90": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "OBWjdLT_Uco": {
+  "sha256": "c2566ee8780f9cbe24ac3779f127ebb880c7bca804fe511c5c15983c4b87a762",
+  "fecha": "2026-11-29",
+  "coincidencia": 99,
+  "total": 1.0,
+  "peor_tramo": 0.97,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 1.02,
+   "40": 0.98,
+   "50": 1.0,
+   "60": 1.03,
+   "70": 0.97,
+   "80": 1.0
+  },
+  "subtitulos": "es-orig"
+ },
+ "O_CqKYC2FEs": {
+  "sha256": "e8149d68f2ade2c8c0225f2e84026e8ae5713263e42757b6af442725baae1e61",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 1.0,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.05,
+   "20": 1.01,
+   "30": 0.95,
+   "40": 1.04,
+   "50": 0.97,
+   "60": 1.02,
+   "70": 1.0,
+   "80": 0.98,
+   "90": 1.04,
+   "100": 0.98,
+   "110": 0.99,
+   "120": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "OhzMr8vLOjw": {
+  "sha256": "04820bb1df3be358370b00451f9bb7f596891bf751738f1cba83a00fcb3e5753",
+  "fecha": "2026-11-29",
+  "coincidencia": 96,
+  "total": 1.0,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.02,
+   "20": 0.99,
+   "30": 1.0,
+   "40": 0.99,
+   "50": 0.98,
+   "60": 1.0
+  },
+  "subtitulos": "es-orig"
+ },
+ "Po7RKjbxVFA": {
+  "sha256": "7a558990543204f2f645167fc81004d0cfe5bd804f93b3cf521db29c0cd5f494",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 1.0,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.08,
+   "10": 0.98,
+   "20": 1.01,
+   "30": 0.93,
+   "40": 0.94
+  },
+  "subtitulos": "es-orig"
+ },
+ "R4dQ4kd5rBk": {
+  "sha256": "50feabfe4370570937a05ac021adc27d1f4221f3d8364d012fa200190bfcf1d2",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.99,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.0,
+   "20": 0.96,
+   "30": 0.94,
+   "40": 0.96,
+   "50": 1.08
+  },
+  "subtitulos": "es-orig"
+ },
+ "RDpNq-_Emtk": {
+  "sha256": "0a7012ad6118e3e4c0be5977e3d386dbde8c7f97ce27a314d79b3e3bac26591a",
+  "fecha": "2026-11-29",
+  "coincidencia": 87,
+  "total": 0.98,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.97,
+   "20": 0.98,
+   "30": 0.96,
+   "40": 1.01,
+   "50": 0.96,
+   "60": 0.98,
+   "70": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "RKwFc46YfuA": {
+  "sha256": "402556a457b53a0128229cf8e7f9683b9602792d1f31a939494049806cc5eb5f",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 0.99,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.98,
+   "20": 0.99,
+   "30": 1.02,
+   "40": 0.96,
+   "50": 1.03,
+   "60": 0.97,
+   "70": 0.96,
+   "80": 0.98
+  },
+  "subtitulos": "es-orig"
+ },
+ "S1JjGMeZHAA": {
+  "sha256": "d867e02f2f48ddeb00439c256759bf01b29ea487d24190716fb3aa1b929a0c19",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.96,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 0.98,
+   "10": 1.02,
+   "20": 0.93,
+   "30": 0.9,
+   "40": 0.96,
+   "50": 0.98,
+   "60": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "SKSPoK9S0Zs": {
+  "sha256": "c8ab7f957dc0ea133380119f676c835f47c97edcc25895891e76c227cf1e723d",
+  "fecha": "2026-11-29",
+  "coincidencia": 83,
+  "total": 1.0,
+  "peor_tramo": 0.7,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.03,
+   "20": 0.97,
+   "30": 0.94,
+   "40": 1.03,
+   "50": 1.03,
+   "60": 0.95,
+   "70": 0.99,
+   "80": 1.06,
+   "90": 0.7
+  },
+  "subtitulos": "es-orig"
+ },
+ "S_3tu4t9OQM": {
+  "sha256": "23ab0cba999b5ee70c1cc1bde98942a48ff2f72db02a1310ac21b8ffcb04589e",
+  "fecha": "2026-11-29",
+  "coincidencia": 91,
+  "total": 0.98,
+  "peor_tramo": 0.88,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.09,
+   "20": 0.88,
+   "30": 1.05,
+   "40": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "TIcOhwRbZis": {
+  "sha256": "69a60f6d35ad3900ff7b3f99b77c6649a51b9a79dd3d50a11e5fad4662fa9894",
+  "fecha": "2026-11-29",
+  "coincidencia": 76,
+  "total": 0.95,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.95,
+   "20": 0.92,
+   "30": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "TXsnzic8gaE": {
+  "sha256": "55600a9ce3e071cd4e4abea5b40baa96b06d90615717f294905a6a43fa7c520d",
+  "fecha": "2026-11-29",
+  "coincidencia": 91,
+  "total": 0.99,
+  "peor_tramo": 0.71,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.02,
+   "20": 1.25,
+   "30": 0.71,
+   "40": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "TjbrRyVvXg4": {
+  "sha256": "0361fc11652d3ba9eba8ed6f686286d9f75e518dd147f179f44c6fae916d4c9b",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.94,
+  "peor_tramo": 0.86,
+  "tramos": {
+   "0": 0.98,
+   "10": 1.0,
+   "20": 0.93,
+   "30": 0.95,
+   "40": 0.95,
+   "50": 0.91,
+   "60": 0.97,
+   "70": 0.95,
+   "80": 0.87,
+   "90": 0.86
+  },
+  "subtitulos": "es-orig"
+ },
+ "UHm0A5o_K-o": {
+  "sha256": "d448f0883b0789e5d7f14e840250937a7deb5d46b0de9720c2c230406bf68806",
+  "fecha": "2026-11-29",
+  "coincidencia": 77,
+  "total": 0.99,
+  "peor_tramo": 0.91,
+  "tramos": {
+   "0": 0.98,
+   "10": 1.01,
+   "20": 1.0,
+   "30": 1.01,
+   "40": 0.99,
+   "50": 1.03,
+   "60": 0.94,
+   "70": 1.02,
+   "80": 1.0,
+   "90": 0.91
+  },
+  "subtitulos": "es-orig"
+ },
+ "UNO7_DY_uHg": {
+  "sha256": "ea401e302946164e348d4a64d8739a7c739525f0003b6e9eb389e56e60913298",
+  "fecha": "2026-11-29",
+  "coincidencia": 100,
+  "total": 1.0,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.01,
+   "20": 0.99,
+   "30": 1.02,
+   "40": 0.98,
+   "50": 1.02,
+   "60": 0.98,
+   "70": 1.0
+  },
+  "subtitulos": "es-orig"
+ },
+ "UQfwvdLvZlQ": {
+  "sha256": "854e4b45943b758ae5abe78d6526a29a24aae52dfe9ac86dad20a021780eeb9d",
+  "fecha": "2026-11-29",
+  "coincidencia": 94,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.05,
+   "10": 1.02,
+   "20": 0.93,
+   "30": 0.99,
+   "40": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "VE84n9LvjB4": {
+  "sha256": "1de2e9625cdede724019fcded2169854b3405804549eb43c53ad48293d12b921",
+  "fecha": "2026-11-29",
+  "coincidencia": 72,
+  "total": 0.83,
+  "peor_tramo": 0.64,
+  "tramos": {
+   "0": 1.06,
+   "10": 0.87,
+   "20": 0.85,
+   "30": 0.72,
+   "40": 0.64
+  },
+  "subtitulos": "es-orig"
+ },
+ "VnBVxfVhpco": {
+  "sha256": "8851641bd9cee60ee0ba9aa8f184f407bb9596831427e67c309da3d946d798de",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.98,
+  "peor_tramo": 0.78,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.96,
+   "20": 1.01,
+   "30": 0.91,
+   "40": 0.99,
+   "50": 1.01,
+   "60": 0.92,
+   "70": 1.04,
+   "80": 0.95,
+   "90": 1.08,
+   "100": 0.78
+  },
+  "subtitulos": "es-orig"
+ },
+ "VqA9xQtgINg": {
+  "sha256": "30b0ee05b78727eeccaf8c068a0e226c71d52022cff2774a470d4088eb32cfd7",
+  "fecha": "2026-11-29",
+  "coincidencia": 94,
+  "total": 1.0,
+  "peor_tramo": 0.92,
+  "tramos": {
+   "0": 1.06,
+   "10": 0.92,
+   "20": 1.02,
+   "30": 1.02,
+   "40": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "Vv4MEiUuy5U": {
+  "sha256": "bf174b24fb625da8d5c48971ccafc95e971a07d141c35aec89fa8856e1a0c027",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 0.97,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.99,
+   "20": 0.94,
+   "30": 0.95,
+   "40": 0.96,
+   "50": 0.96,
+   "60": 0.98,
+   "70": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "XDKa0AszaOg": {
+  "sha256": "8b209ce975a00928a454600d02681a985df77c95e7fc7e4e30c54b1b72cd071b",
+  "fecha": "2026-11-29",
+  "coincidencia": 79,
+  "total": 0.95,
+  "peor_tramo": 0.83,
+  "tramos": {
+   "0": 0.97,
+   "10": 0.94,
+   "20": 0.96,
+   "30": 1.05,
+   "40": 0.91,
+   "50": 0.94,
+   "60": 1.0,
+   "70": 0.83
+  },
+  "subtitulos": "es-orig"
+ },
+ "XfCCtYWkuXk": {
+  "sha256": "2a06cbc74436f938d9c4b5a8c8f2bee22291fd52b8a2dd1f38d9d44811f61e62",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.99,
+   "20": 1.01,
+   "30": 0.98,
+   "40": 0.99,
+   "50": 1.03,
+   "60": 0.95,
+   "70": 1.01,
+   "80": 0.95,
+   "90": 0.98,
+   "100": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "YLBFBgZGeUg": {
+  "sha256": "dbcf0288f50d040d390c91a36f2a117e1bf592923779844598beba44668a2c2e",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.91,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 0.96,
+   "10": 0.97,
+   "20": 0.87,
+   "30": 0.89,
+   "40": 0.88,
+   "50": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "Yell2AbX0zI": {
+  "sha256": "ca43a9ea6eaebe2df09614aad450867d188359472934db5fa710b11140daeb88",
+  "fecha": "2026-11-29",
+  "coincidencia": 96,
+  "total": 1.0,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.01,
+   "20": 1.0,
+   "30": 0.98,
+   "40": 1.02,
+   "50": 0.99,
+   "60": 1.03,
+   "70": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "YrS3wxLaDQE": {
+  "sha256": "1b3d521ee0c06d7e29162acc06fb96811530e0be7d1b91b1c5323036f402d27f",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.99,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 1.1,
+   "10": 0.87,
+   "20": 1.04,
+   "30": 0.99,
+   "40": 1.0
+  },
+  "subtitulos": "es-orig"
+ },
+ "Z5kIqjSLwW0": {
+  "sha256": "d4221ec33af30e4d8c1192e9100b983575de528e49593884f493f4bb4768eb11",
+  "fecha": "2026-11-29",
+  "coincidencia": 97,
+  "total": 0.99,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.99,
+   "20": 1.0,
+   "30": 1.0,
+   "40": 1.0,
+   "50": 0.98,
+   "60": 1.0
+  },
+  "subtitulos": "en-orig"
+ },
+ "ZCjErsntfEE": {
+  "sha256": "ded73df47955cbd3eeb74cde01c8afd8c664c7121e5dc7aab2fd3dc0a8d3d3fa",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.99,
+  "peor_tramo": 0.85,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.06,
+   "20": 0.95,
+   "30": 1.07,
+   "40": 0.95,
+   "50": 0.94,
+   "60": 1.08,
+   "70": 1.0,
+   "80": 0.89,
+   "90": 1.05,
+   "100": 0.85
+  },
+  "subtitulos": "es-orig"
+ },
+ "ZLfl4kMk38Y": {
+  "sha256": "0eeefffa500f495f764ed6c7effe353c556f760d10b0fc0f4e28da26f4e75bb8",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 1.0,
+  "peor_tramo": 0.77,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.07,
+   "20": 0.95,
+   "30": 1.02,
+   "40": 1.18,
+   "50": 0.8,
+   "60": 1.05,
+   "70": 0.77
+  },
+  "subtitulos": "es-orig"
+ },
+ "ZVf9_1jbP-c": {
+  "sha256": "1894374b4ff21b1d26867ec3efeff18aed010cfac92d4b034ac0fcc27c8ecbd4",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.98,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 0.97,
+   "10": 1.0,
+   "20": 0.97,
+   "30": 1.03,
+   "40": 0.93,
+   "50": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "Zv4MXPZ1l4E": {
+  "sha256": "81568816e48c7411619b1fe35a66d2ca23fce1496198dc47e56548324af0c57e",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.99,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.99,
+   "20": 1.01,
+   "30": 0.98,
+   "40": 1.01,
+   "50": 0.97,
+   "60": 0.98,
+   "70": 1.02,
+   "80": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "_N0n_D2YGts": {
+  "sha256": "e3bab44d981bd6485eb7f0ca7e7156b3171fe321f2ef79e251f0e8093e4cf3a0",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.99,
+  "peor_tramo": 0.91,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.97,
+   "20": 1.0,
+   "30": 0.96,
+   "40": 1.02,
+   "50": 0.91
+  },
+  "subtitulos": "es-orig"
+ },
+ "__70vf4B78w": {
+  "sha256": "ff1cedb4b6b3890ab0b31b010bb8c2c04f7479f3e07a909bbce2d424cb97724f",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 1.0,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.09,
+   "20": 0.94,
+   "30": 0.98,
+   "40": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "_y2-TMiGzgI": {
+  "sha256": "e9ea113bb1a1f8c75ec7413248bd280bd7c7f2dafa68ac379f8ac2a31d7a590b",
+  "fecha": "2026-11-29",
+  "coincidencia": 80,
+  "total": 0.95,
+  "peor_tramo": 0.82,
+  "tramos": {
+   "0": 0.97,
+   "10": 0.97,
+   "20": 0.97,
+   "30": 0.95,
+   "40": 0.97,
+   "50": 0.97,
+   "60": 0.82,
+   "70": 0.93,
+   "80": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "a-CYc9V2Tfk": {
+  "sha256": "9629c2f51160599f7613718ffd1c123b23a7c4be2cab4799e91c8ff77bc1b3e4",
+  "fecha": "2026-11-29",
+  "coincidencia": 71,
+  "total": 0.89,
+  "peor_tramo": 0.74,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.97,
+   "20": 0.96,
+   "30": 0.77,
+   "40": 0.74
+  },
+  "subtitulos": "es-orig"
+ },
+ "acEbr6wRrRY": {
+  "sha256": "83a43e87dbb273512203832215dd2267c980d4b154890d25d8b26f512e7db56b",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.05,
+   "20": 0.96,
+   "30": 1.02,
+   "40": 0.97,
+   "50": 0.99,
+   "60": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "ap3FagiFYOo": {
+  "sha256": "448d68afede487e42a801728f11af9fc53f87adfe17c6f6aaccf5e6ad8b9b00e",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.95,
+  "peor_tramo": 0.84,
+  "tramos": {
+   "0": 0.97,
+   "10": 0.98,
+   "20": 0.84
+  },
+  "subtitulos": "es-orig"
+ },
+ "buYNUS0f9K8": {
+  "sha256": "770834db0a42100586e0545ad44c15bb93fea0e52a522953a55dbba92017f103",
+  "fecha": "2026-11-29",
+  "coincidencia": 90,
+  "total": 1.0,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.97,
+   "20": 0.99,
+   "30": 1.04,
+   "40": 1.01,
+   "50": 0.96,
+   "60": 0.99,
+   "70": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "d-MCWFhuFqU": {
+  "sha256": "55bcd58fd584b6542573e829c67b49f95e5d475c6cf86e83f2d70367d3b7a8af",
+  "fecha": "2026-11-29",
+  "coincidencia": 82,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.97,
+   "20": 1.04,
+   "30": 0.97,
+   "40": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "d597QbMqe_E": {
+  "sha256": "89b1f5f639470e9bd719a77635364452ecee1157df93065d511ce66b65b3160d",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.98,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.96,
+   "20": 0.98
+  },
+  "subtitulos": "es-orig"
+ },
+ "d9ObhvSrEcc": {
+  "sha256": "8eac60d95e30b33f4145b3dc79edbb3bf1ac19a3e63480e6d37481a8c3b6d35c",
+  "fecha": "2026-11-29",
+  "coincidencia": 100,
+  "total": 1.0,
+  "peor_tramo": 0.99,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 1.0,
+   "40": 1.0,
+   "50": 1.01
+  },
+  "subtitulos": "es-orig"
+ },
+ "dAXUQNwMYxg": {
+  "sha256": "85e01dbea4338ac60bbadce0804cf35c6fbe46531d07b81c6cf2f053a89157e5",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 0.96,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.98,
+   "20": 0.98,
+   "30": 0.98,
+   "40": 0.9,
+   "50": 0.94,
+   "60": 0.99,
+   "70": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "dUAM-Y4wB0Q": {
+  "sha256": "d81e567ece5c51449c438b8fafe76618780bdfe004c2a62623deb7ec568cd28c",
+  "fecha": "2026-11-29",
+  "coincidencia": 97,
+  "total": 1.01,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 1.03,
+   "10": 0.98,
+   "20": 1.0,
+   "30": 0.99,
+   "40": 1.01,
+   "50": 1.01,
+   "60": 0.99,
+   "70": 1.04,
+   "80": 1.07
+  },
+  "subtitulos": "es-orig"
+ },
+ "dyUVu61l2rE": {
+  "sha256": "faa994856c34f3a0c993e997d5618c7672a81dfe2ede6cc62eaa86e09a7fcd1d",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.98,
+  "peor_tramo": 0.97,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.0,
+   "20": 0.97,
+   "30": 0.98,
+   "40": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "f6iMHDvUUBI": {
+  "sha256": "1caaf53c55ff0b7cafbeaa259d30903413934a8b6f1c72e4c78b3acfe85def98",
+  "fecha": "2026-11-29",
+  "coincidencia": 97,
+  "total": 0.99,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.98,
+   "20": 0.99,
+   "30": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "fLuvsXgoRRw": {
+  "sha256": "ede7b3c3720c348cbdb818a0e8631d3e82f79d43e4b2e1a53514d07527c3d45a",
+  "fecha": "2026-11-29",
+  "coincidencia": 78,
+  "total": 0.98,
+  "peor_tramo": 0.7,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.97,
+   "20": 1.0,
+   "30": 1.02,
+   "40": 0.98,
+   "50": 0.96,
+   "60": 0.98,
+   "70": 1.06,
+   "80": 0.99,
+   "90": 0.7
+  },
+  "subtitulos": "es-orig"
+ },
+ "fMH4eIvcUJM": {
+  "sha256": "6f5571cb7b4b8cf3a5babc7de8846f6eac38972304bb8323cd7ae73adcc8f5ec",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.97,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.93,
+   "20": 0.98,
+   "30": 1.01,
+   "40": 0.93,
+   "50": 1.02,
+   "60": 1.0,
+   "70": 0.89,
+   "80": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "fRTpmnqKV7A": {
+  "sha256": "621aadf6588dd8ea30dde0d2f3589efabaab3a8d03e3d6b2cc41fca892cf6355",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.92,
+  "tramos": {
+   "0": 1.04,
+   "10": 1.01,
+   "20": 0.95,
+   "30": 1.02,
+   "40": 0.99,
+   "50": 0.99,
+   "60": 0.99,
+   "70": 0.99,
+   "80": 1.04,
+   "90": 0.97,
+   "100": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "fvQniqoYXTo": {
+  "sha256": "7f20be7156e20c6d76e8c6ca6ad65880cfb6d1ae872e5b1f77a195d3193358b8",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.99,
+   "20": 1.03,
+   "30": 0.95,
+   "40": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "fxeUZd9Q8TE": {
+  "sha256": "029ca19dea2374e694a8c577e1f1a5ce0cf1eacf037ab9d908d13d7bad8fac78",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.98,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.97,
+   "20": 1.0,
+   "30": 0.94,
+   "40": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "gcDbT614HqQ": {
+  "sha256": "ffd8d0258132cb39aea2c8754e5466dff1246250b3cd090b64d444b35a84e61b",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 0.93,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.95,
+   "20": 0.91,
+   "30": 0.91,
+   "40": 0.91,
+   "50": 0.95,
+   "60": 0.89,
+   "70": 0.94,
+   "80": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "hBTwrYi2-jI": {
+  "sha256": "74b0913941888410e5748434963a2aa27f52599c028287e242502fb78b448a19",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 0.99,
+  "peor_tramo": 0.92,
+  "tramos": {
+   "0": 1.02,
+   "10": 1.02,
+   "20": 0.92
+  },
+  "subtitulos": "es-orig"
+ },
+ "iK6HH7SaB7Q": {
+  "sha256": "64556b0a61b29ddfab1ec99079ccd2f22c909bb000b0a1865b832e3c192fd09c",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 1.0,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.97,
+   "20": 1.0,
+   "30": 1.04,
+   "40": 0.97,
+   "50": 0.87
+  },
+  "subtitulos": "es-orig"
+ },
+ "iQ14D90p9vE": {
+  "sha256": "3f30e28dac1a9cccc16eb14d341ce49ef511194a8bfecd95d275d02e70983b6f",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 0.99,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 1.02,
+   "40": 0.97,
+   "50": 1.02,
+   "60": 0.96,
+   "70": 1.01,
+   "80": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "j7fV1ukvqB0": {
+  "sha256": "9255790eb899b38ad9bd88de7e94ca322392e61e9afc8f818ce76cc80e9f9e2b",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.97,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.98,
+   "20": 1.01,
+   "30": 0.98,
+   "40": 0.9,
+   "50": 0.99,
+   "60": 1.02,
+   "70": 0.95,
+   "80": 0.94
+  },
+  "subtitulos": "es-orig"
+ },
+ "jCovP6-xVRE": {
+  "sha256": "5b4e1f983752485c09c13375e588a4b5c3c53cfb7211d6d9edbc576729c9a998",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 0.96,
+  "peor_tramo": 0.72,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.98,
+   "20": 0.94,
+   "30": 0.94,
+   "40": 0.93,
+   "50": 0.98,
+   "60": 0.99,
+   "70": 0.96,
+   "80": 0.97,
+   "90": 0.72
+  },
+  "subtitulos": "es-orig"
+ },
+ "jCuMWcY_uKc": {
+  "sha256": "db3afb641a70be95f60a1e4d99849f5b118f5930b525b922042730445383eaae",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 1.0,
+  "peor_tramo": 0.85,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.02,
+   "20": 1.02,
+   "30": 1.0,
+   "40": 0.98,
+   "50": 0.85
+  },
+  "subtitulos": "es-orig"
+ },
+ "kP6dtsyfqxA": {
+  "sha256": "2f7a63856db0e642ab8fa09c060388db180438d9eaeaab1bd8bad849aa2cf2ec",
+  "fecha": "2026-11-29",
+  "coincidencia": 84,
+  "total": 0.98,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.97,
+   "20": 1.01,
+   "30": 0.96,
+   "40": 1.02,
+   "50": 0.97,
+   "60": 0.99,
+   "70": 0.99,
+   "80": 1.0,
+   "90": 0.96,
+   "100": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "kRafjT3flxA": {
+  "sha256": "5db103348e0649c4e77c7d74f034f8012d1e06e97893f7be8749766fd8726050",
+  "fecha": "2026-11-29",
+  "coincidencia": 90,
+  "total": 0.96,
+  "peor_tramo": 0.87,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.97,
+   "20": 1.03,
+   "30": 0.95,
+   "40": 0.92,
+   "50": 0.91,
+   "60": 1.0,
+   "70": 0.97,
+   "80": 0.97,
+   "90": 0.96,
+   "100": 0.87
+  },
+  "subtitulos": "es-orig"
+ },
+ "kmLaXKMDLp0": {
+  "sha256": "e0a6b012dfd6af88e6bd919720f3ea1126e56f8a7371fa3e6adf952f415e263e",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 1.0,
+  "peor_tramo": 0.9,
+  "tramos": {
+   "0": 1.03,
+   "10": 1.01,
+   "20": 0.97,
+   "30": 1.01,
+   "40": 1.0,
+   "50": 1.0,
+   "60": 0.99,
+   "70": 1.0,
+   "80": 1.02,
+   "90": 0.9
+  },
+  "subtitulos": "es-orig"
+ },
+ "lAUmwGh68vc": {
+  "sha256": "46dfa68c2b59f3cd105f6f40458625cee1bb4ade88755fec96c621057382a82f",
+  "fecha": "2026-11-29",
+  "coincidencia": 78,
+  "total": 0.96,
+  "peor_tramo": 0.81,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.97,
+   "20": 0.89,
+   "30": 0.97,
+   "40": 0.99,
+   "50": 1.0,
+   "60": 0.81
+  },
+  "subtitulos": "es-orig"
+ },
+ "lCyj_oMMmkg": {
+  "sha256": "9885d4732ae86b441b341208c26391d24465f0fa15fd31543550c37241d91fbe",
+  "fecha": "2026-11-29",
+  "coincidencia": 100,
+  "total": 1.0,
+  "peor_tramo": 0.99,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 1.0,
+   "40": 1.0,
+   "50": 1.01,
+   "60": 0.99,
+   "70": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "lHH-Hjhoibs": {
+  "sha256": "21d0495b3755903717fdaa32d845911d30757b4abd35213d49dbd32709b7c8f8",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 0.98,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.98,
+   "20": 0.98,
+   "30": 1.0,
+   "40": 1.0,
+   "50": 1.01,
+   "60": 0.96,
+   "70": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "lUVpkupR-go": {
+  "sha256": "b38e4dd06bc8cdf751071bd0547a0d2aab84fcd3fa7fa4322d492e5eb8058475",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.98,
+  "peor_tramo": 0.8,
+  "tramos": {
+   "0": 1.04,
+   "10": 1.01,
+   "20": 0.93,
+   "30": 0.98,
+   "40": 1.07,
+   "50": 0.9,
+   "60": 0.98,
+   "70": 0.8
+  },
+  "subtitulos": "es-orig"
+ },
+ "lxavdgPGKSg": {
+  "sha256": "902c087289aab66324173433a1f1f07dc752dd390925b2ac88b9602f86da988a",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.99,
+  "peor_tramo": 0.78,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.97,
+   "20": 0.98,
+   "30": 1.04,
+   "40": 0.95,
+   "50": 0.97,
+   "60": 1.0,
+   "70": 1.01,
+   "80": 0.97,
+   "90": 0.97,
+   "100": 0.99,
+   "110": 0.78
+  },
+  "subtitulos": "es-orig"
+ },
+ "neHEgplQPR0": {
+  "sha256": "5d3863fa2a8ed08e17e064cffc46e71cdddd6e6ccdabeb90ca04de9184f5875f",
+  "fecha": "2026-11-29",
+  "coincidencia": 89,
+  "total": 1.0,
+  "peor_tramo": 0.97,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.99,
+   "20": 1.01,
+   "30": 0.97,
+   "40": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "onvnEDH0rsw": {
+  "sha256": "1ee2fdbc9f851b28ce2894bda33a1f4b79689f8de3e0be70915aa45a351f4777",
+  "fecha": "2026-11-29",
+  "coincidencia": 94,
+  "total": 1.0,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.01,
+   "10": 0.99,
+   "20": 1.02,
+   "30": 0.99,
+   "40": 1.01,
+   "50": 1.0,
+   "60": 1.0,
+   "70": 0.98,
+   "80": 1.0,
+   "90": 1.0,
+   "100": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "ooBreqHT36o": {
+  "sha256": "1b082c417fe6a97f707db62a56997219b16fca46cdd2ea07095f620dd398f41b",
+  "fecha": "2026-11-29",
+  "coincidencia": 93,
+  "total": 0.99,
+  "peor_tramo": 0.84,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.94,
+   "20": 0.98,
+   "30": 0.98,
+   "40": 1.08,
+   "50": 0.84
+  },
+  "subtitulos": "es-orig"
+ },
+ "prtCGrnBrJU": {
+  "sha256": "1ab2d1e3d016101f0f7ba7e951c7c938ff076292600014b0f624a0bed39e7c3f",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.98,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.0,
+   "20": 1.01,
+   "30": 1.01,
+   "40": 1.01,
+   "50": 0.98,
+   "60": 1.0
+  },
+  "subtitulos": "es-orig"
+ },
+ "pt5Mdz04-cM": {
+  "sha256": "0b51068573ed4070a366b73b262dce4fd86e48546cee1e922c27c37ac4420f88",
+  "fecha": "2026-11-29",
+  "coincidencia": 86,
+  "total": 0.99,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.96,
+   "20": 1.0,
+   "30": 0.99,
+   "40": 0.98,
+   "50": 1.01,
+   "60": 1.0,
+   "70": 0.99,
+   "80": 1.03,
+   "90": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "qfzCQma0OTE": {
+  "sha256": "73fffaf25eccf66a82d3a3d4d8da0c1a5da9b8f5ba77e7f06f1e319cb3b90f23",
+  "fecha": "2026-11-29",
+  "coincidencia": 63,
+  "total": 0.94,
+  "peor_tramo": 0.74,
+  "tramos": {
+   "0": 0.96,
+   "10": 1.03,
+   "20": 0.86,
+   "30": 0.98,
+   "40": 0.84,
+   "50": 1.07,
+   "60": 0.74,
+   "70": 1.16,
+   "80": 0.97,
+   "90": 0.9,
+   "100": 0.9,
+   "110": 0.89
+  },
+  "subtitulos": "es-orig"
+ },
+ "qiQ6tCrBN84": {
+  "sha256": "11a9cfb8750f30c2ec243074645b5fceae8dd827380e90b645b4cadb2a709d61",
+  "fecha": "2026-11-29",
+  "coincidencia": 97,
+  "total": 1.0,
+  "peor_tramo": 0.99,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.01,
+   "20": 1.0,
+   "30": 1.01,
+   "40": 1.0,
+   "50": 0.99,
+   "60": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "r3ychf3IR0w": {
+  "sha256": "bb7164fc211fd9499da9669cbf5b8ed32a38b0a54c65697fc6b6ec6f7546f526",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.02,
+   "20": 1.0,
+   "30": 0.95,
+   "40": 0.98,
+   "50": 0.97,
+   "60": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "rANlqIOhVpg": {
+  "sha256": "3eb0e8369b770d9bfa7f3eefe878999d34ae306776eab2000e15d1b11baa132c",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.98,
+  "peor_tramo": 0.82,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.92,
+   "20": 1.02,
+   "30": 1.02,
+   "40": 0.94,
+   "50": 0.82
+  },
+  "subtitulos": "es-orig"
+ },
+ "rBryaAveL7s": {
+  "sha256": "bcc931952403e5328cfe2a8eebc91356ee2ba379e8cd2c8989a7a92d35756037",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 0.99,
+  "peor_tramo": 0.91,
+  "tramos": {
+   "0": 1.05,
+   "10": 0.98,
+   "20": 0.99,
+   "30": 1.0,
+   "40": 0.94,
+   "50": 0.91
+  },
+  "subtitulos": "es-orig"
+ },
+ "s3BhZjDjI08": {
+  "sha256": "e9389a81b107f1100abc3f55f2a419887567cfecf376d3acec98b994944d8b97",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.97,
+  "peor_tramo": 0.85,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.97,
+   "20": 0.85,
+   "30": 1.01,
+   "40": 0.88,
+   "50": 1.02,
+   "60": 1.01,
+   "70": 0.95
+  },
+  "subtitulos": "es-orig"
+ },
+ "sImW9XAxEhg": {
+  "sha256": "4e69a70009650b5f96b001e0690d33f43fcf4590241b7cd23ec94a35d7ac04d4",
+  "fecha": "2026-11-29",
+  "coincidencia": 68,
+  "total": 0.98,
+  "peor_tramo": 0.8,
+  "tramos": {
+   "0": 1.06,
+   "10": 0.99,
+   "20": 0.98,
+   "30": 0.95,
+   "40": 1.02,
+   "50": 1.05,
+   "60": 0.92,
+   "70": 0.95,
+   "80": 0.8
+  },
+  "subtitulos": "es-orig"
+ },
+ "sN6bl7BecfM": {
+  "sha256": "67ec0fc9d8f933894069c9877caa438be993609c34bdaea0c094d9bcdd3d686a",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 1.0,
+  "peor_tramo": 0.85,
+  "tramos": {
+   "0": 1.06,
+   "10": 0.95,
+   "20": 0.99,
+   "30": 0.98,
+   "40": 1.02,
+   "50": 0.85
+  },
+  "subtitulos": "es-orig"
+ },
+ "smvpuYlXIfk": {
+  "sha256": "3439b9c04ee599b799ef9fc42d85d942713b1b52cdb5b97d4b4b65f3c76bd8d8",
+  "fecha": "2026-11-29",
+  "coincidencia": 92,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.02,
+   "10": 1.0,
+   "20": 0.99,
+   "30": 1.02,
+   "40": 1.01,
+   "50": 0.95,
+   "60": 0.96
+  },
+  "subtitulos": "es-orig"
+ },
+ "sxrxy6W82PI": {
+  "sha256": "5829fa2673031d91b76ae0d00d90c7eb41678ce5f8be141bba4e98602f8766f7",
+  "fecha": "2026-11-29",
+  "coincidencia": 96,
+  "total": 0.99,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 0.98,
+   "10": 1.02,
+   "20": 0.98,
+   "30": 1.06,
+   "40": 0.94,
+   "50": 1.0,
+   "60": 0.97,
+   "70": 1.04,
+   "80": 0.94,
+   "90": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "uD3kT1JhzQA": {
+  "sha256": "232f1068c79658a4d4189d88981f49697cb209472271ca757cacdcae1929e3ee",
+  "fecha": "2026-11-29",
+  "coincidencia": 90,
+  "total": 0.99,
+  "peor_tramo": 0.84,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.96,
+   "20": 1.0,
+   "30": 1.0,
+   "40": 1.02,
+   "50": 0.84
+  },
+  "subtitulos": "es-orig"
+ },
+ "uJEaarNA4lg": {
+  "sha256": "fe7b6b74bb0fc561415e905285d218e299025cb55d08fa3b8ceb189643673e1e",
+  "fecha": "2026-11-29",
+  "coincidencia": 87,
+  "total": 0.95,
+  "peor_tramo": 0.84,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.96,
+   "20": 0.93,
+   "30": 0.95,
+   "40": 0.95,
+   "50": 0.84
+  },
+  "subtitulos": "es-orig"
+ },
+ "uTK163_YBKw": {
+  "sha256": "08e70154c39cb3250929c640115ef6e5bf0882464ed2e7d22aabb0024be71e6f",
+  "fecha": "2026-11-29",
+  "coincidencia": 82,
+  "total": 0.97,
+  "peor_tramo": 0.93,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.97,
+   "20": 0.98,
+   "30": 0.97,
+   "40": 0.93
+  },
+  "subtitulos": "es-orig"
+ },
+ "uoXj8kT0OYo": {
+  "sha256": "71f2b6f003dfea32a5e5c73c45666d56d52e9f81d084e2f45527b406b6449e13",
+  "fecha": "2026-11-29",
+  "coincidencia": 73,
+  "total": 0.98,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 0.99,
+   "10": 0.96,
+   "20": 0.96,
+   "30": 0.99,
+   "40": 0.97,
+   "50": 0.96,
+   "60": 0.99,
+   "70": 0.99,
+   "80": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "vvRkLA4hS2Q": {
+  "sha256": "7639f9fbfc24c2cd5058e25d0e2b2db0570d58227e4b0d6251611ae996e83a77",
+  "fecha": "2026-11-29",
+  "coincidencia": 75,
+  "total": 0.95,
+  "peor_tramo": 0.74,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.0,
+   "20": 0.92,
+   "30": 0.94,
+   "40": 0.84,
+   "50": 1.0,
+   "60": 0.94,
+   "70": 1.04,
+   "80": 1.03,
+   "90": 0.9,
+   "100": 0.74
+  },
+  "subtitulos": "es-orig"
+ },
+ "wVgLeCKiMbI": {
+  "sha256": "174f5eff41c5c37cb751a735a55e29210409393a99c409f8379a276b2a15800e",
+  "fecha": "2026-11-29",
+  "coincidencia": 83,
+  "total": 0.99,
+  "peor_tramo": 0.96,
+  "tramos": {
+   "0": 0.99,
+   "10": 1.0,
+   "20": 1.0,
+   "30": 0.96,
+   "40": 0.98,
+   "50": 1.01,
+   "60": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "weFG2319BPo": {
+  "sha256": "1a9c7ae59c095f344ea4d588362c78f757521356b9101eddaf4aa31d4223cb10",
+  "fecha": "2026-11-29",
+  "coincidencia": 84,
+  "total": 0.99,
+  "peor_tramo": 0.94,
+  "tramos": {
+   "0": 1.01,
+   "10": 1.01,
+   "20": 0.99,
+   "30": 1.01,
+   "40": 0.96,
+   "50": 1.02,
+   "60": 0.94
+  },
+  "subtitulos": "es-orig"
+ },
+ "xCOHurJ04fM": {
+  "sha256": "9a525b8d4a11d7f3a89e0d2fd3cbc438a162a787d08a8cf96233cc5f4463fbd9",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.99,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.98,
+   "20": 0.99,
+   "30": 0.98,
+   "40": 1.0,
+   "50": 0.98,
+   "60": 1.03,
+   "70": 0.97,
+   "80": 0.98,
+   "90": 1.02,
+   "100": 0.89
+  },
+  "subtitulos": "es-orig"
+ },
+ "xO5ErzjQyPU": {
+  "sha256": "f734b648385c4bf5f7f0750b28df6085c542d0a0ad8dd4b1589a8e8cb202671a",
+  "fecha": "2026-11-29",
+  "coincidencia": 90,
+  "total": 0.96,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 0.98,
+   "10": 0.99,
+   "20": 0.98,
+   "30": 0.98,
+   "40": 0.89,
+   "50": 0.91
+  },
+  "subtitulos": "es-orig"
+ },
+ "xV_5Yb6FvIk": {
+  "sha256": "15d3da192f13cabb1d7516f97390c69d4d8fbf811b4766634f316017c75105c0",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.82,
+  "peor_tramo": 0.71,
+  "tramos": {
+   "0": 0.95,
+   "10": 0.87,
+   "20": 0.77,
+   "30": 0.9,
+   "40": 0.85,
+   "50": 0.71,
+   "60": 0.73
+  },
+  "subtitulos": "es-orig"
+ },
+ "xm5DwQEdN7E": {
+  "sha256": "aff536861312e7948645774a43cef104655ce77dca1ae25ec1997e195ca39692",
+  "fecha": "2026-11-29",
+  "coincidencia": 88,
+  "total": 0.98,
+  "peor_tramo": 0.89,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.98,
+   "20": 0.97,
+   "30": 1.06,
+   "40": 0.89,
+   "50": 0.97,
+   "60": 0.97,
+   "70": 0.97
+  },
+  "subtitulos": "es-orig"
+ },
+ "yWTsym6bjDA": {
+  "sha256": "c934a70e9ad27f1af9357f464b53c838121a45bf6e2738352f91f41f03ef3b7d",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.0,
+   "10": 1.01,
+   "20": 1.0,
+   "30": 0.95,
+   "40": 1.04,
+   "50": 0.95,
+   "60": 1.01,
+   "70": 0.99
+  },
+  "subtitulos": "es-orig"
+ },
+ "ydOtfZxHCoE": {
+  "sha256": "0f96daf87f124622eb42cb3f169cb12d54f9d9e378f58d253641d126eedecbb0",
+  "fecha": "2026-11-29",
+  "coincidencia": 85,
+  "total": 0.99,
+  "peor_tramo": 0.69,
+  "tramos": {
+   "0": 1.02,
+   "10": 0.99,
+   "20": 0.97,
+   "30": 1.04,
+   "40": 0.69
+  },
+  "subtitulos": "es-orig"
+ },
+ "ywz1cdzOCnY": {
+  "sha256": "4e582fd36e952402ea89a069b4f9fd1ce7064d6808f5c5a9091b0f4cf9dcfa13",
+  "fecha": "2026-11-29",
+  "coincidencia": 77,
+  "total": 0.92,
+  "peor_tramo": 0.82,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.91,
+   "20": 0.82
+  },
+  "subtitulos": "es-orig"
+ },
+ "yzCv6mEoHU4": {
+  "sha256": "67d114fe0d0b92d4ff7cc6c59a49b2b06b5705deb3873d07e87ce370b1f8f41f",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.99,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.04,
+   "10": 0.99,
+   "20": 0.98,
+   "30": 0.99,
+   "40": 0.95,
+   "50": 1.05
+  },
+  "subtitulos": "es-orig"
+ },
+ "z7P11lcD-t0": {
+  "sha256": "d27b310f4af7d0f7ae636e41931e8e731b791de4c2ad5c7f33fc09d1dc25d1ac",
+  "fecha": "2026-11-29",
+  "coincidencia": 95,
+  "total": 0.97,
+  "peor_tramo": 0.83,
+  "tramos": {
+   "0": 1.0,
+   "10": 0.98,
+   "20": 0.98,
+   "30": 0.98,
+   "40": 0.94,
+   "50": 1.02,
+   "60": 0.91,
+   "70": 1.0,
+   "80": 0.93,
+   "90": 1.03,
+   "100": 0.83
+  },
+  "subtitulos": "es-orig"
+ },
+ "zIHI497CyTo": {
+  "sha256": "dd246708529fbc8da2c17b3eeb694388941aa65a9e663ef0c7309000ce16ac9c",
+  "fecha": "2026-11-29",
+  "coincidencia": 98,
+  "total": 1.0,
+  "peor_tramo": 0.95,
+  "tramos": {
+   "0": 1.02,
+   "10": 1.02,
+   "20": 0.97,
+   "30": 1.03,
+   "40": 0.97,
+   "50": 1.0,
+   "60": 1.0,
+   "70": 1.02,
+   "80": 1.01,
+   "90": 0.95
+  },
+  "subtitulos": "es-orig"
+ }
+}

@@ -1,0 +1,43 @@
+---
+// Créditos: curso, profesor, estudiantes y agradecimientos. Los nombres están en src/data/creditos.ts
+import Base from '../../layouts/Base.astro';
+import { SITIO } from '../../config';
+import { CURSO, PROFESORES, ESTUDIANTES, AGRADECIMIENTOS } from '../../data/creditos';
+---
+<Base titulo="Créditos" activo="creditos" descripcion={`Créditos del ${SITIO.nombre}.`}>
+  <div class="creditos">
+    <h1>Créditos</h1>
+    <p class="intro">
+      Este archivo se construyó en {CURSO.año} en la Unidad de Formación <em>{CURSO.unidad}</em> del {CURSO.institucion}.
+      Las grabaciones pertenecen a la {SITIO.institucion}.
+    </p>
+
+    <section>
+      <h2>{PROFESORES.length === 1 ? 'Profesor' : 'Profesores'}</h2>
+      <ul class="nombres">{PROFESORES.map((n) => <li>{n}</li>)}</ul>
+    </section>
+
+    <section>
+      <h2>Estudiantes</h2>
+      <p class="nota">Transcribieron, revisaron y corrigieron las grabaciones.</p>
+      <ul class="nombres columnas">{ESTUDIANTES.map((n) => <li>{n}</li>)}</ul>
+    </section>
+
+    {AGRADECIMIENTOS.length > 0 && (
+      <section>
+        <h2>Agradecimientos</h2>
+        <ul class="nombres">{AGRADECIMIENTOS.map((n) => <li>{n}</li>)}</ul>
+      </section>
+    )}
+  </div>
+</Base>
+
+<style>
+  .creditos { max-width: var(--lectura); margin: 0 auto; }
+  .intro { font-family: var(--serif); font-size: 1.12rem; line-height: 1.7; }
+  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .05em; color: var(--azul); margin: 2.2rem 0 .6rem; border-bottom: 1px solid var(--linea); padding-bottom: .4rem; }
+  .nota { color: var(--gris); margin: 0 0 .8rem; font-size: .95rem; }
+  .nombres { list-style: none; padding: 0; margin: 0; font-family: var(--serif); font-size: 1.08rem; }
+  .nombres li { padding: .2rem 0; break-inside: avoid; }
+  .columnas { columns: 2 16rem; column-gap: 2rem; }
+</style>

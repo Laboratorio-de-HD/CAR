@@ -1,0 +1,152 @@
+---
+// Molde común: menú arriba, contenido, pie abajo. Todas las páginas lo usan.
+import { Image } from 'astro:assets';
+import '../styles/global.css';
+import { SITIO, MENU, enlace } from '../config';
+import logoHorizontal from '../assets/logo-car-horizontal.png';
+import logoMonograma from '../assets/logo-car-monograma.png';
+
+interface Props {
+  titulo?: string;        // título de la página (va antes del nombre del sitio en la pestaña)
+  descripcion?: string;
+  activo?: string;        // clave de la sección del menú que se marca como actual
+}
+const { titulo, descripcion = SITIO.nombre, activo = '' } = Astro.props;
+const tituloPestana = titulo ? `${titulo} · ${SITIO.nombre}` : SITIO.nombre;
+const altLogo = SITIO.institucion;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloPestana}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="icon" type="image/png" sizes="32x32" href={enlace('favicon-32.png')} />
+    <link rel="apple-touch-icon" href={enlace('apple-touch-icon.png')} />
+    <meta name="theme-color" content="#003F80" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="cabecera-interior">
+        <a class="marca" href={enlace()} aria-label={`${SITIO.nombre}: inicio`}>
+          <Image class="logo-grande" src={logoHorizontal} alt={altLogo} height={40} densities={[1, 2]} loading="eager" />
+          <Image class="logo-chico" src={logoMonograma} alt="" height={30} densities={[1, 2]} loading="eager" />
+          <span class="marca-texto" aria-hidden="true">
+            <span class="marca-nombre">Cátedra Alfonso Reyes</span>
+            <span class="marca-tec">Tecnológico de Monterrey</span>
+          </span>
+        </a>
+
+        <nav class="menu" id="menu" aria-label="Secciones">
+          <ul>
+            {MENU.filter((s) => s.mostrar).map((s) => (
+              <li>
+                <a href={enlace(s.ruta)} aria-current={s.clave === activo ? 'page' : undefined}>{s.texto}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <a class="boton-buscar" href={enlace('buscar/')} aria-label="Buscar en las transcripciones" title="Buscar">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </a>
+
+        <button class="boton-menu" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <slot />
+    </main>
+
+    <footer class="pie">
+      <div class="pie-interior">
+        <p class="pie-institucion">{SITIO.institucion}</p>
+        <p>{SITIO.laboratorio}</p>
+        <p class="pie-enlaces">
+          <a href={SITIO.repositorio}>GitHub</a>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Menú plegable en pantallas angostas
+      const boton = document.querySelector<HTMLButtonElement>('.boton-menu');
+      const menu = document.getElementById('menu');
+      boton?.addEventListener('click', () => {
+        const abierto = boton.getAttribute('aria-expanded') === 'true';
+        boton.setAttribute('aria-expanded', String(!abierto));
+        boton.setAttribute('aria-label', abierto ? 'Abrir menú' : 'Cerrar menú');
+        menu?.classList.toggle('abierto', !abierto);
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  .saltar {
+    position: absolute; left: -999px; top: 0;
+    background: #fff; color: var(--azul); padding: .5rem 1rem; z-index: 10;
+  }
+  .saltar:focus { left: 1rem; }
+
+  /* ---------- Menú ---------- */
+  .cabecera { background: var(--azul); color: #fff; position: sticky; top: 0; z-index: 5; }
+  .cabecera-interior {
+    max-width: var(--ancho); margin: 0 auto; padding: 0 1rem;
+    min-height: 60px; display: flex; align-items: center; gap: 1rem;
+  }
+  .marca { display: flex; align-items: center; margin-right: auto; padding: 10px 0; }
+  .marca :global(img) { display: block; width: auto; }
+  .logo-grande { height: 40px; }
+  .logo-chico { height: 30px; display: none !important; }
+  /* Nombre en texto junto al monograma (solo en pantallas angostas) */
+  .marca { text-decoration: none; color: #fff; gap: .65rem; }
+  .marca-texto { display: none; flex-direction: column; line-height: 1.15; }
+  .marca-nombre { font-weight: 600; font-size: 1rem; letter-spacing: .01em; }
+  .marca-tec { font-size: .78rem; opacity: .9; }
+
+  .menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .25rem; }
+  .menu a {
+    display: block; color: #fff; text-decoration: none;
+    padding: .45rem .7rem; border-radius: 4px; font-size: .98rem;
+  }
+  .menu a:hover { background: rgba(255,255,255,.12); }
+  .menu a[aria-current='page'] { box-shadow: inset 0 -3px 0 #fff; border-radius: 0; }
+
+  .boton-buscar, .boton-menu {
+    color: #fff; background: none; border: 0; padding: .5rem; cursor: pointer;
+    display: flex; align-items: center; border-radius: 4px;
+  }
+  .boton-buscar:hover, .boton-menu:hover { background: rgba(255,255,255,.12); color: #fff; }
+  .boton-menu { display: none; }
+
+  /* Pantallas angostas: monograma, ☰ y menú desplegable */
+  @media (max-width: 900px) {
+    .logo-grande { display: none !important; }
+    .logo-chico { display: block !important; }
+    .marca-texto { display: flex; }
+    .boton-menu { display: flex; }
+    .menu {
+      display: none; position: absolute; left: 0; right: 0; top: 100%;
+      background: var(--azul); border-top: 1px solid rgba(255,255,255,.2);
+      padding: .5rem 1rem 1rem;
+    }
+    .menu.abierto { display: block; }
+    .menu ul { flex-direction: column; }
+    .menu a { padding: .7rem .5rem; font-size: 1.05rem; }
+    .menu a[aria-current='page'] { box-shadow: inset 3px 0 0 #fff; }
+  }
+
+  /* ---------- Pie ---------- */
+  .pie { background: #F4F6F9; border-top: 1px solid var(--linea); color: var(--gris); font-size: .9rem; }
+  .pie-interior { max-width: var(--ancho); margin: 0 auto; padding: 1.5rem 1rem 2rem; }
+  .pie p { margin: .2rem 0; }
+  .pie-institucion { color: var(--azul-oscuro); font-weight: 600; }
+  .pie-enlaces { margin-top: .6rem !important; }
+</style>

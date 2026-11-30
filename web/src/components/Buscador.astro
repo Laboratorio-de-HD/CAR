@@ -1,0 +1,74 @@
+---
+// Caja de búsqueda grande del Inicio, con chips de temas que rotan.
+// Por ahora envía a /buscar/?q=...; Pagefind se conecta en el paso 6.
+import { SITIO, enlace } from '../config';
+
+interface Props { temas: string[] }
+const { temas } = Astro.props;
+---
+<section class="portada">
+  <h1 class="titulo">{SITIO.nombre}</h1>
+  <p class="subtitulo">Transcripciones de conferencias, seminarios y conversaciones.</p>
+
+  <form class="buscador" action={enlace('buscar/')} method="get" role="search">
+    <label class="oculto" for="q">Buscar en las transcripciones</label>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="q" name="q" type="search" autocomplete="off"
+      placeholder="Busca un tema, idea o nombre" />
+    <button type="submit">Buscar</button>
+  </form>
+
+  <ul class="chips" aria-label="Temas sugeridos">
+    {temas.map((t, i) => (
+      <li class={i < 5 ? 'visible' : ''}><a href={`${enlace('buscar/')}?q=${encodeURIComponent(t)}`}>{t}</a></li>
+    ))}
+  </ul>
+</section>
+
+<script>
+  // Rota los chips de temas: muestra 5 a la vez y cambia cada 9 segundos.
+  const lista = document.querySelector('.chips');
+  const chips = lista ? [...lista.querySelectorAll('li')] : [];
+  const quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (chips.length > 5 && !quieto) {
+    let inicio = 0;
+    setInterval(() => {
+      if (lista?.matches(':hover, :focus-within')) return;   // no cambia mientras el usuario los usa
+      inicio = (inicio + 5) % chips.length;
+      chips.forEach((c, i) => c.classList.toggle('visible', ((i - inicio + chips.length) % chips.length) < 5));
+    }, 9000);
+  }
+</script>
+
+<style>
+  .portada { text-align: center; padding: 3rem 0 1.5rem; }
+  .titulo { font-family: var(--serif); font-weight: 400; font-size: clamp(1.7rem, 4vw, 2.6rem); margin-bottom: .4rem; }
+  .subtitulo { color: var(--gris); margin: 0 auto 1.8rem; max-width: 36rem; }
+
+  .buscador {
+    display: flex; align-items: center; gap: .5rem; max-width: 40rem; margin: 0 auto;
+    border: 1px solid #C9D2DC; border-radius: 999px; padding: .35rem .4rem .35rem 1.1rem;
+    background: #fff; box-shadow: 0 1px 6px rgba(32,33,36,.08); color: var(--gris);
+  }
+  .buscador:focus-within { box-shadow: 0 2px 10px rgba(0,63,128,.18); border-color: var(--azul); }
+  .buscador input {
+    flex: 1; min-width: 0; border: 0; outline: 0; font: inherit; font-size: 1.05rem;
+    padding: .55rem 0; background: transparent; color: var(--texto);
+  }
+  .buscador button {
+    border: 0; border-radius: 999px; background: var(--azul); color: #fff; font: inherit;
+    padding: .6rem 1.2rem; cursor: pointer;
+  }
+  .buscador button:hover { background: var(--azul-oscuro); }
+
+  .chips { list-style: none; padding: 0; margin: 1.2rem auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; min-height: 2.4rem; }
+  .chips li { display: none; animation: aparecer .9s ease; }
+  .chips li.visible { display: block; }
+  .chips a {
+    display: block; padding: .3rem .85rem; border-radius: 999px; text-decoration: none;
+    background: var(--azul-claro); color: var(--azul); font-size: .92rem;
+  }
+  .chips a:hover { background: var(--azul); color: #fff; }
+  @keyframes aparecer { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .chips li { animation: none; } }
+</style>
