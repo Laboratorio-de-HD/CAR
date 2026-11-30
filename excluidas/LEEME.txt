@@ -1,0 +1,14 @@
+Transcripciones que NO se publican todavía (decisiones del 2026-11-29). Para publicar una, sigue
+«Cómo se publica una transcripción» en el README.md de la raíz: arreglar el motivo, moverla a
+data/transcripciones/, llenar su fila en la hoja, verificarla y abrir un Pull Request.
+
+subtitulos_crudos/  Subtítulos automáticos de YouTube sin depurar (sin puntuación, frases cortadas,
+                    varios sin hablantes). Falta depurarlos.
+marcados_no/        En la hoja, «¿Debe ser considerado?» = No. Para publicarlas: cambiar a Sí y verificarlas
+                    (algunas también están resumidas).
+resumidas/          Comparadas con los subtítulos de su video, recogen menos del 80 % de lo dicho o algún
+                    tramo de 10 min menos del 60 %: una IA las resumió. Falta completar los tramos.
+id_equivocado/      El texto no corresponde a su video: hay que transcribir el video correcto.
+                    A7DlcDL8WsQ.txt contiene el seminario de Javier Roiz (1a sesión, publicado como Ceg3mnyGZgs);
+                    l0I0XRdbJ2Y.txt contiene Knight, Parte I, no la Parte II.
+clasificacion_2026-11-29.csv  Medición de cada transcripción revisada (coincidencia y palabras por tramo).
