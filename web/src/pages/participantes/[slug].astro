@@ -1,7 +1,7 @@
 ---
 // Página de cada participante: /participantes/nombre-apellido/
 import Base from '../../layouts/Base.astro';
-import { personas, reloj, tipoVisible, type Persona } from '../../lib/datos';
+import { personas, tipoVisible, type Persona } from '../../lib/datos';
 import { enlace } from '../../config';
 
 export function getStaticPaths() {
@@ -21,10 +21,7 @@ const n = p.apariciones.length;
       {p.apariciones.map((a) => (
         <li>
           <a class="titulo" href={enlace(`archivo/${a.id}/`)}>{a.titulo}</a>
-          <span class="detalle">
-            {tipoVisible(a.tipo)}
-            {a.desde > 0 && <> · <a href={`${enlace(`archivo/${a.id}/`)}#t=${a.desde}`}>primera intervención en {reloj(a.desde)}</a></>}
-          </span>
+          <span class="detalle">{tipoVisible(a.tipo)}</span>
         </li>
       ))}
     </ul>
