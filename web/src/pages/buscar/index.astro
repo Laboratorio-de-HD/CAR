@@ -1,0 +1,134 @@
+---
+// Buscar: /buscar/?q=palabras
+// Usa el índice de Pagefind, que se genera al compilar (npm run build). Con "npm run dev" no hay índice.
+// Cada resultado es una grabación, con hasta 3 pasajes; cada pasaje lleva al párrafo exacto (#t=N).
+import Base from '../../layouts/Base.astro';
+import { enlace } from '../../config';
+---
+<Base titulo="Buscar" descripcion="Busca en el texto de todas las transcripciones.">
+  <div class="buscar" data-base={enlace()}>
+    <h1>Buscar</h1>
+    <form class="caja" role="search" id="formulario">
+      <label class="oculto" for="q">Buscar en las transcripciones</label>
+      <input id="q" name="q" type="search" placeholder="Busca un tema, idea o nombre" autocomplete="off" autofocus />
+      <button type="submit">Buscar</button>
+    </form>
+    <p class="estado" id="estado" aria-live="polite"></p>
+    <ol class="resultados" id="resultados"></ol>
+    <noscript><p>El buscador necesita JavaScript.</p></noscript>
+  </div>
+</Base>
+
+<script>
+  const contenedor = document.querySelector<HTMLElement>('.buscar')!;
+  const base = contenedor.dataset.base!;                 // "/CAR/"
+  const entrada = document.getElementById('q') as HTMLInputElement;
+  const estado = document.getElementById('estado')!;
+  const lista = document.getElementById('resultados')!;
+  const PASAJES = 3, CONTEXTO = 18;                       // pasajes por grabación; palabras a cada lado
+
+  let pagefind: any = null;
+  async function cargar() {
+    if (pagefind) return pagefind;
+    try {
+      pagefind = await import(/* @vite-ignore */ `${base}pagefind/pagefind.js`);
+      await pagefind.options({ baseUrl: base });
+      return pagefind;
+    } catch {
+      estado.textContent = 'El índice de búsqueda no está disponible. (Se genera al compilar el sitio: npm run build y luego npm run preview.)';
+      return null;
+    }
+  }
+
+  const escapar = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  const reloj = (s: number) => {
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
+    return h ? `${h}:${String(m).padStart(2, '0')}:${String(x).padStart(2, '0')}` : `${m}:${String(x).padStart(2, '0')}`;
+  };
+
+  // Pasaje alrededor de una palabra encontrada, con la palabra resaltada.
+  function pasaje(palabras: string[], pos: number) {
+    const ini = Math.max(0, pos - CONTEXTO), fin = Math.min(palabras.length, pos + CONTEXTO + 1);
+    const partes = palabras.slice(ini, fin).map((w, i) => (ini + i === pos ? `<mark>${escapar(w)}</mark>` : escapar(w)));
+    return `${ini > 0 ? '… ' : ''}${partes.join(' ')}${fin < palabras.length ? ' …' : ''}`;
+  }
+
+  // El párrafo (#t=N) que contiene una posición: el último ancla "t=N" antes de esa palabra.
+  function parrafo(anclas: any[], pos: number) {
+    let mejor = null;
+    for (const a of anclas) if (/^t=\d+$/.test(a.id) && a.location <= pos) mejor = a;
+    return mejor;
+  }
+
+  async function buscar(q: string) {
+    const termino = q.trim();
+    history.replaceState(null, '', termino ? `?q=${encodeURIComponent(termino)}` : location.pathname);
+    lista.replaceChildren();
+    if (!termino) { estado.textContent = ''; return; }
+    const pf = await cargar(); if (!pf) return;
+    estado.textContent = 'Buscando…';
+    const busqueda = await pf.search(termino);
+    if (entrada.value.trim() !== termino) return;         // llegó otra búsqueda mientras tanto
+    const datos = await Promise.all(busqueda.results.slice(0, 30).map((r: any) => r.data()));
+    const n = busqueda.results.length;
+    estado.textContent = n ? `${n} ${n === 1 ? 'grabación' : 'grabaciones'} con “${termino}”` : `Ninguna grabación contiene “${termino}”.`;
+
+    for (const d of datos) {
+      const palabras = d.content.split(/\s+/);
+      // posiciones encontradas, sin repetir párrafo, hasta PASAJES
+      const vistos = new Set<string>(); const pasajes: string[] = [];
+      for (const pos of d.locations) {
+        const a = parrafo(d.anchors, pos); if (!a || vistos.has(a.id)) continue;
+        vistos.add(a.id);
+        const t = +a.id.slice(2);
+        pasajes.push(`<li><a href="${d.url}#${a.id}"><span class="t">${reloj(t)}</span> ${pasaje(palabras, pos)}</a></li>`);
+        if (pasajes.length >= PASAJES) break;
+      }
+      const li = document.createElement('li');
+      li.innerHTML =
+        `<a class="titulo" href="${d.url}">${escapar(d.meta.title ?? d.url)}</a>` +
+        (d.meta.personas ? `<span class="personas">${escapar(d.meta.personas)}</span>` : '') +
+        (pasajes.length ? `<ul class="pasajes">${pasajes.join('')}</ul>` : `<p class="pasaje-unico">${d.excerpt}</p>`) +
+        (vistos.size < new Set(d.locations.map((p: number) => parrafo(d.anchors, p)?.id)).size
+          ? `<a class="mas" href="${d.url}">Más coincidencias en esta grabación →</a>` : '');
+      lista.append(li);
+    }
+  }
+
+  let espera: number | undefined;
+  entrada.addEventListener('input', () => { clearTimeout(espera); espera = window.setTimeout(() => buscar(entrada.value), 250); });
+  document.getElementById('formulario')!.addEventListener('submit', (e) => { e.preventDefault(); buscar(entrada.value); });
+
+  const inicial = new URLSearchParams(location.search).get('q') ?? '';
+  entrada.value = inicial;
+  if (inicial) buscar(inicial);
+</script>
+
+<style>
+  .buscar { max-width: var(--lectura); margin: 0 auto; }
+  .caja { display: flex; gap: .5rem; margin: 1rem 0; }
+  .caja input {
+    flex: 1; min-width: 0; font: inherit; font-size: 1.05rem; padding: .6rem 1rem;
+    border: 1px solid #C9D2DC; border-radius: 999px;
+  }
+  .caja input:focus { outline: 0; border-color: var(--azul); box-shadow: 0 0 0 3px rgba(0,63,128,.15); }
+  .caja button { border: 0; border-radius: 999px; background: var(--azul); color: #fff; font: inherit; padding: .6rem 1.2rem; cursor: pointer; }
+  .caja button:hover { background: var(--azul-oscuro); }
+  .estado { color: var(--gris); font-size: .92rem; }
+
+  .resultados { list-style: none; padding: 0; margin: 0; }
+  .resultados :global(> li) { padding: 1.2rem 0; border-bottom: 1px solid var(--linea); }
+  .resultados :global(.titulo) { font-family: var(--serif); font-size: 1.2rem; text-decoration: none; }
+  .resultados :global(.titulo:hover) { text-decoration: underline; }
+  .resultados :global(.personas) { display: block; color: var(--gris); font-size: .9rem; margin: .1rem 0 .5rem; }
+  .resultados :global(.pasajes) { list-style: none; padding: 0; margin: 0; }
+  .resultados :global(.pasajes li) { margin: .4rem 0; }
+  .resultados :global(.pasajes a) {
+    display: block; color: var(--texto); text-decoration: none; font-family: var(--serif);
+    padding: .35rem .6rem; border-left: 3px solid var(--linea); line-height: 1.55;
+  }
+  .resultados :global(.pasajes a:hover) { border-left-color: var(--azul); background: #F7F9FC; }
+  .resultados :global(.t) { font: 12px ui-monospace, monospace; color: #8A949E; margin-right: .3rem; }
+  .resultados :global(mark) { background: var(--marca); padding: 0 2px; border-radius: 2px; }
+  .resultados :global(.mas) { display: inline-block; margin-top: .4rem; font-size: .88rem; }
+</style>

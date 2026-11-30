@@ -1,0 +1,131 @@
+---
+// Página de cada grabación: /archivo/ID/
+// El texto va escrito en el HTML al compilar; el video es complementario y se carga al primer clic.
+import Base from '../../layouts/Base.astro';
+import { grabaciones, bloques, tipoVisible, reloj, minutos, slug, type Grabacion } from '../../lib/datos';
+import { enlace } from '../../config';
+
+export function getStaticPaths() {
+  return grabaciones().map((g) => ({ params: { id: g.id }, props: { g } }));
+}
+
+interface Props { g: Grabacion }
+const { g } = Astro.props;
+const titulo = g.titulo;
+const personas = g.invitados;
+const texto = bloques(g.turnos);
+const youtube = (s = 0) => `https://www.youtube.com/watch?v=${g.id}${s ? `&t=${Math.max(0, s - 2)}s` : ''}`;
+---
+<Base titulo={titulo} activo="archivo" descripcion={`Transcripción: ${titulo}${personas.length ? ` (${personas.join(', ')})` : ''}`}>
+  <article class="grabacion" data-id={g.id} data-pagefind-body>
+    <header class="encabezado">
+      <p class="migas" data-pagefind-ignore><a href={enlace('archivo/')}>Archivo</a></p>
+      <h1 data-pagefind-meta="title">{titulo}</h1>
+      {personas.length > 0 && (
+        <p class="personas" data-pagefind-meta="personas">
+          {personas.map((n, i) => <>{i > 0 && ' · '}<a href={enlace(`participantes/${slug(n)}/`)}>{n}</a></>)}
+        </p>
+      )}
+      <p class="datos" data-pagefind-ignore>{tipoVisible(g.tipo)} · {minutos(g.duracion)} · <a href={youtube()} rel="noopener">Ver en YouTube</a></p>
+    </header>
+
+    <div class="video" id="video" data-pagefind-ignore>
+      <div class="reproductor" id="reproductor">
+        <button class="cerrar" id="cerrar" type="button" title="Cerrar (Esc)" aria-label="Cerrar reproductor">×</button>
+        <button class="portadilla" id="portadilla" type="button" aria-label="Reproducir el video">
+          <img src={`https://i.ytimg.com/vi/${g.id}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360" />
+          <span class="play" aria-hidden="true">▶</span>
+        </button>
+        <div id="yt"></div>
+      </div>
+    </div>
+    <p class="aviso" id="aviso" hidden data-pagefind-ignore></p>
+
+    <p class="ayuda" data-pagefind-ignore>Haz clic en una frase para escucharla · <kbd>Espacio</kbd> pausa o reanuda · <kbd>Esc</kbd> cierra el reproductor · el tiempo del margen es el enlace a ese párrafo</p>
+
+    <section class="transcripcion" id="transcripcion" aria-label="Transcripción" lang={g.idioma}>
+      {texto.map((b) => (
+        <>
+          {b.mostrarNombre && <h2 class="hablante">{b.hablante}</h2>}
+          {b.parrafos.map((p) => (
+            <p class="parrafo" id={`t=${p.inicio}`} data-inicio={p.inicio}>
+              <a class="tiempo" href={`#t=${p.inicio}`} title="Enlace a este párrafo" data-pagefind-ignore>{reloj(p.inicio)}</a>
+              <span class="cuerpo">
+                {p.fragmentos.map((f) => (
+                  <><span class="frase" data-inicio={f.inicio} data-hora={reloj(f.inicio)}>{f.texto}</span>{' '}</>
+                ))}
+              </span>
+            </p>
+          ))}
+        </>
+      ))}
+    </section>
+  </article>
+</Base>
+
+<script>
+  import { iniciarReproductor } from '../../scripts/reproductor';
+  iniciarReproductor();
+</script>
+
+<style>
+  .grabacion { max-width: var(--lectura); margin: 0 auto; }
+  .migas { margin: 0 0 .5rem; font-size: .9rem; }
+  .migas a { text-decoration: none; }
+  .encabezado h1 { font-family: var(--serif); font-weight: 400; margin-bottom: .4rem; }
+  .personas { margin: 0 0 .25rem; font-weight: 500; color: var(--azul-oscuro); }
+  .personas a { color: inherit; text-decoration: none; }
+  .personas a:hover { text-decoration: underline; }
+  .datos { margin: 0 0 1.25rem; color: var(--gris); font-size: .92rem; }
+
+  /* Video: ocupa su lugar arriba; si suena y se baja a leer, pasa a mini-reproductor */
+  .video { max-width: 36rem; aspect-ratio: 16 / 9; margin-bottom: .5rem; }
+  .reproductor { width: 100%; height: 100%; background: #000; border-radius: 8px; overflow: hidden; position: relative; }
+  .reproductor :global(iframe), #yt { width: 100%; height: 100%; display: block; border: 0; }
+  .reproductor:global(.mini) {
+    position: fixed; right: 16px; bottom: 16px; width: 320px; height: 180px; z-index: 20;
+    box-shadow: 0 6px 24px rgba(0,0,0,.25);
+  }
+  @media (max-width: 600px) { .reproductor:global(.mini) { width: 200px; height: 113px; right: 8px; bottom: 8px; } }
+  .cerrar {
+    display: none; position: absolute; top: 4px; right: 4px; z-index: 3; width: 28px; height: 28px;
+    border: 0; border-radius: 50%; background: rgba(0,0,0,.65); color: #fff; font-size: 18px; line-height: 28px; cursor: pointer;
+  }
+  .reproductor:global(.mini) .cerrar { display: block; }
+
+  .portadilla { position: absolute; inset: 0; z-index: 2; padding: 0; border: 0; cursor: pointer; background: #000; }
+  .portadilla img { width: 100%; height: 100%; object-fit: cover; opacity: .85; display: block; }
+  .portadilla:hover img { opacity: 1; }
+  .play {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: 64px; height: 64px; border-radius: 50%; background: rgba(0,63,128,.92); color: #fff;
+    font-size: 26px; line-height: 64px; padding-left: 5px;
+  }
+
+  .aviso { background: #FFF3CD; border-radius: 8px; padding: .5rem .8rem; font-size: .9rem; }
+  .ayuda { font-size: .82rem; color: var(--gris); margin: .5rem 0 1.5rem; }
+  kbd { font: 12px ui-monospace, monospace; border: 1px solid #D0D7DE; border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; color: var(--texto); }
+
+  /* Transcripción como documento */
+  .transcripcion { font-family: var(--serif); font-size: 1.12rem; line-height: 1.75; }
+  .hablante {
+    font-family: var(--sans); font-size: .85rem; font-weight: 700; color: var(--azul);
+    text-transform: uppercase; letter-spacing: .04em; margin: 2rem 0 .5rem 4.5rem;
+  }
+  .parrafo { display: grid; grid-template-columns: 4.5rem 1fr; margin: 0 0 1rem; border-radius: 6px; scroll-margin-top: 80px; transition: background .6s; }
+  .parrafo:global(.marcado) { background: #FFF8D6; }
+  .tiempo { font: 12px/2.4 ui-monospace, monospace; color: #8A949E; text-decoration: none; padding-right: .75rem; text-align: right; }
+  .tiempo:hover { color: var(--azul); text-decoration: underline; }
+  .frase { cursor: pointer; border-radius: 3px; position: relative; }
+  .frase:hover { background: var(--azul-claro); }
+  .frase:hover::after {
+    content: attr(data-hora); position: absolute; left: 0; top: -1.5em; font: 11px/1.4 ui-monospace, monospace;
+    background: var(--texto); color: #fff; padding: 1px 5px; border-radius: 3px; white-space: nowrap; pointer-events: none;
+  }
+  .frase:global(.activa) { background: var(--marca); }
+  @media (max-width: 600px) {
+    .parrafo { grid-template-columns: 3.2rem 1fr; }
+    .hablante { margin-left: 3.2rem; }
+    .transcripcion { font-size: 1.05rem; }
+  }
+</style>

@@ -1,0 +1,44 @@
+---
+// Participantes: índice por apellido. Solo los invitados de la hoja de metadatos;
+// moderadores y público no aparecen (decisión 2026-11-28).
+import Base from '../../layouts/Base.astro';
+import { personas, claveApellido, type Persona } from '../../lib/datos';
+import { enlace } from '../../config';
+
+const todas = personas();
+const grupos: { titulo: string; gente: Persona[] }[] = [{ titulo: '', gente: todas }];
+const letra = (p: Persona) => claveApellido(p.nombre).charAt(0).toUpperCase();
+---
+<Base titulo="Participantes" activo="participantes" descripcion="Personas que participan en las grabaciones de la Cátedra Alfonso Reyes.">
+  <div class="participantes">
+    <h1>Participantes</h1>
+    <p class="intro">{todas.length} invitados, ordenados por apellido. Cada nombre lleva a sus grabaciones.</p>
+
+    {grupos.filter((gr) => gr.gente.length).map((gr) => (
+      <section>
+        {gr.titulo && <h2>{gr.titulo} <span class="num">({gr.gente.length})</span></h2>}
+        <ul class="indice">
+          {gr.gente.map((p, i) => (
+            <li>
+              {(i === 0 || letra(p) !== letra(gr.gente[i - 1])) && <span class="letra" aria-hidden="true">{letra(p)}</span>}
+              <a href={enlace(`participantes/${p.slug}/`)}>{p.nombre}</a>
+              {p.apariciones.length > 1 && <span class="num"> ({p.apariciones.length})</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .participantes { max-width: var(--ancho); margin: 0 auto; }
+  .intro { color: var(--gris); margin-top: 0; max-width: var(--lectura); }
+  h2 { font-size: 1.15rem; border-bottom: 1px solid var(--linea); padding-bottom: .4rem; margin-top: 2rem; }
+  .indice { list-style: none; padding: 0; margin: 0; columns: 3 14rem; column-gap: 2rem; }
+  .indice li { padding: .25rem 0; break-inside: avoid; }
+  .indice a { text-decoration: none; }
+  .indice a:hover { text-decoration: underline; }
+  .letra { display: block; font-weight: 700; color: var(--azul); margin-top: .6rem; font-size: .9rem; }
+  .num { color: var(--gris); font-size: .88rem; font-weight: 400; }
+</style>

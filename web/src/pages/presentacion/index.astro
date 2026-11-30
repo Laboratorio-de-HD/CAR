@@ -1,0 +1,106 @@
+---
+// Presentación: el archivo, la Cátedra, cómo se hizo y cómo citar.
+// Las cifras se calculan en cada compilación a partir de data/transcripciones/.
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import { SITIO, enlace } from '../../config';
+import { grabaciones, personas } from '../../lib/datos';
+import { CURSO } from '../../data/creditos';
+import logoCompleto from '../../assets/logo-car-completo.png';
+
+const g = grabaciones();
+const horas = Math.round(g.reduce((s, x) => s + x.duracion, 0) / 3600);
+const nPersonas = personas().length;
+const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno : varios}`;
+---
+<Base titulo="Presentación" activo="presentacion" descripcion={`Qué es el ${SITIO.nombre}, la Cátedra Alfonso Reyes y cómo se hicieron las transcripciones.`}>
+  <article class="presentacion">
+    <h1>Presentación</h1>
+
+    <section>
+      <h2>El archivo</h2>
+      <p>
+        Este sitio reúne transcripciones de conferencias, seminarios y conversaciones de la Cátedra Alfonso Reyes.
+        Cada transcripción está sincronizada con su video: al hacer clic en una frase, el video se reproduce desde ese momento.
+      </p>
+      <p>
+        El texto completo de todas las grabaciones se puede buscar desde el <a href={enlace()}>Inicio</a>,
+        recorrer en el <a href={enlace('archivo/')}>Archivo</a> o explorar por <a href={enlace('participantes/')}>Participantes</a>.
+        Cada párrafo tiene su propio enlace, de modo que se puede citar y compartir un pasaje exacto.
+      </p>
+      <p class="cifras">
+        {plural(g.length, 'grabación', 'grabaciones')} · cerca de {plural(horas, 'hora', 'horas')} · {plural(nPersonas, 'participante identificado', 'participantes identificados')}
+      </p>
+    </section>
+
+    <section>
+      <h2>La Cátedra Alfonso Reyes</h2>
+      <Image class="logo" src={logoCompleto} alt={SITIO.institucion} width={320} densities={[1, 2]} />
+      <p>
+        La Cátedra Alfonso Reyes es un espacio de reflexión con las voces más relevantes del pensamiento contemporáneo;
+        representa una plataforma abierta, diversa y plural para cubrir dos objetivos centrales:
+      </p>
+      <ul>
+        <li>Dotar a nuestra comunidad de herramientas conceptuales para comprender los desafíos de nuestro tiempo desde una perspectiva humanística.</li>
+        <li>Reflexionar sobre el pasado para imaginar el futuro.</li>
+      </ul>
+      <p>
+        Esta Cátedra rinde tributo al espíritu humanista y hospitalario del escritor regiomontano Alfonso Reyes,
+        figura central del pensamiento hispanoamericano del siglo XX. Los invitados de la Cátedra Alfonso Reyes son
+        relevantes voces de las humanidades que cuestionan nuestra forma de habitar y coexistir en el mundo.
+      </p>
+      <p>
+        Las presentaciones siempre han sido gratuitas y abiertas al público. Estas reflexiones están documentadas en la
+        <a href="https://www.youtube.com/@CatedraAR">videoteca</a> y en los libros <cite>Cuadernos de la Cátedra Alfonso Reyes</cite>
+        y <cite>Reflexiones para el siglo XXI</cite>.
+      </p>
+      <p>
+        El enfoque de la Cátedra hacia los problemas actuales, vinculado a la academia e intereses del Tecnológico de Monterrey,
+        respalda el compromiso social de la institución y fortalece un vínculo positivo con la comunidad y los medios de comunicación.
+      </p>
+    </section>
+
+    <section>
+      <h2>Cómo se hizo</h2>
+      <p>
+        Las transcripciones parten de los subtítulos automáticos de YouTube. Se depuraron con apoyo de herramientas de
+        inteligencia artificial y las revisaron y corrigieron estudiantes de la Unidad de Formación
+        <em>{CURSO.unidad}</em> del {CURSO.institucion}, en {CURSO.año}. Ver <a href={enlace('creditos/')}>Créditos</a>.
+      </p>
+      <p>Al revisarlas se corrigieron la puntuación, los nombres propios y la identificación de quién habla. No se resumió ni se reescribió lo dicho, y cada grabación conserva su idioma original.</p>
+      <p>
+        Antes de publicarlas, cada transcripción se comparó tramo por tramo con los subtítulos de su video, para confirmar
+        que corresponde a esa grabación y que recoge lo dicho completo. Las que no pasaron esta revisión no se publican por ahora.
+      </p>
+      <p>
+        Puede haber errores de transcripción. La sincronía con el video es por fragmento, no por palabra: al hacer clic,
+        el video empieza unos segundos antes de la frase. Si encuentras un error, puedes reportarlo en el
+        <a href={`${SITIO.repositorio}/issues`}>repositorio del proyecto</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Cómo citar</h2>
+      <p>Sugerimos citar la grabación, la Cátedra y esta transcripción, con el minuto del pasaje:</p>
+      <p class="cita-formato">
+        Apellido, Nombre. «Título de la grabación». Cátedra Alfonso Reyes, Tecnológico de Monterrey.
+        Transcripción en <em>{SITIO.nombre}</em>, min. mm:ss. Dirección del párrafo.
+      </p>
+      <p>
+        La dirección del párrafo se obtiene con el tiempo que aparece en el margen de cada párrafo: al hacer clic en él,
+        la barra del navegador muestra el enlace a ese pasaje.
+      </p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .presentacion { max-width: var(--lectura); margin: 0 auto; }
+  .presentacion p, .presentacion li { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .05em; color: var(--azul); margin: 2.4rem 0 .8rem; border-bottom: 1px solid var(--linea); padding-bottom: .4rem; }
+  .cifras { font-family: var(--sans) !important; font-size: .95rem !important; color: var(--gris); border-left: 3px solid var(--azul); padding-left: .8rem; }
+  .logo { float: right; width: 200px; height: auto; margin: .3rem 0 1rem 1.5rem; }
+  @media (max-width: 600px) { .logo { float: none; display: block; width: 220px; margin: 0 auto 1rem; } }
+  section { overflow: hidden; }
+  .cita-formato { background: #F7F9FC; border-radius: 6px; padding: .8rem 1rem; font-size: 1rem !important; }
+</style>

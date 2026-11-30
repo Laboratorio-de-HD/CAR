@@ -1,0 +1,45 @@
+---
+// Página de cada participante: /participantes/nombre-apellido/
+import Base from '../../layouts/Base.astro';
+import { personas, reloj, tipoVisible, type Persona } from '../../lib/datos';
+import { enlace } from '../../config';
+
+export function getStaticPaths() {
+  return personas().map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+interface Props { p: Persona }
+const { p } = Astro.props;
+const n = p.apariciones.length;
+---
+<Base titulo={p.nombre} activo="participantes" descripcion={`Grabaciones de la Cátedra Alfonso Reyes en que participa ${p.nombre}.`}>
+  <div class="persona">
+    <p class="migas"><a href={enlace('participantes/')}>Participantes</a></p>
+    <h1>{p.nombre}</h1>
+    <p class="intro">Participa en {n} {n === 1 ? 'grabación' : 'grabaciones'}.</p>
+
+    <ul class="lista">
+      {p.apariciones.map((a) => (
+        <li>
+          <a class="titulo" href={enlace(`archivo/${a.id}/`)}>{a.titulo}</a>
+          <span class="detalle">
+            {tipoVisible(a.tipo)}
+            {a.desde > 0 && <> · <a href={`${enlace(`archivo/${a.id}/`)}#t=${a.desde}`}>primera intervención en {reloj(a.desde)}</a></>}
+          </span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .persona { max-width: var(--lectura); margin: 0 auto; }
+  .migas { margin: 0 0 .5rem; font-size: .9rem; }
+  .migas a { text-decoration: none; }
+  h1 { font-family: var(--serif); font-weight: 400; }
+  .intro { color: var(--gris); margin-top: 0; }
+  .lista { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+  .lista li { padding: .8rem 0; border-bottom: 1px solid var(--linea); }
+  .titulo { font-family: var(--serif); font-size: 1.15rem; text-decoration: none; }
+  .titulo:hover { text-decoration: underline; }
+  .detalle { display: block; color: var(--gris); font-size: .9rem; margin-top: .15rem; }
+</style>
