@@ -1,4 +1,4 @@
-﻿[00:36] >> Peter Singer: Thank you very much for the warm welcome, or should I say welcomes, many of them. It's a great pleasure to be here. It's my first visit to Monterrey and to Tec. It's fascinating to see your beautiful campus, and I've had a chance already to speak to a number of professors and students, and I appreciate your great interest in ethical issues.
+[00:36] >> Peter Singer: Thank you very much for the warm welcome, or should I say welcomes, many of them. It's a great pleasure to be here. It's my first visit to Monterrey and to Tec. It's fascinating to see your beautiful campus, and I've had a chance already to speak to a number of professors and students, and I appreciate your great interest in ethical issues.
 
 
 [01:02] So, I want to thank Professor López for the invitation to come, and Dr. Professor Bustani and Professor Rangel for the hospitality that I have been shown in this very fine campus that you have.
@@ -268,7 +268,7 @@
 [38:28] Not only for ourselves, but that we will hope to see gradually spreading across the entire world, so that we have a world that practices an attitude of refraining from violence wherever it can, not only to our fellow human beings, but to members of other species as well. Thank you very much for your attention.
 
 
-[39:06] >> Moderador/a (nombre desconocido): Thank you very much, Dr. Singer, for your lecture. We will now read the questions that have been asked by the audience here, and in other campuses of the Sistema Tecnológico de Monterrey. With the purpose of answering as many questions as possible, similar ones have been grouped.
+[39:06] >> Moderador/a: Thank you very much, Dr. Singer, for your lecture. We will now read the questions that have been asked by the audience here, and in other campuses of the Sistema Tecnológico de Monterrey. With the purpose of answering as many questions as possible, similar ones have been grouped.
 
 
 [39:23] First question; it's a long one. What are the real chances of having in the future a reformed World Trade Organization, with a commitment to more fundamental goals, such as human welfare and environmental issues? Is it more likely that the World Trade Organization, keeping free trade as its main goal, could at least act fairly?
@@ -286,7 +286,7 @@
 [40:50] So in that respect I see a lot of positives in the situation. And I hope that the pressure will force the developed nations to reform the WTO and to make it fairer in all the respects that the questioner mentioned. But, you know, how likely this is to happen, I simply don't know. I'm sorry.
 
 
-[41:15] >> Moderador/a (nombre desconocido): How can we implement the Kyoto Protocol?
+[41:15] >> Moderador/a: How can we implement the Kyoto Protocol?
 
 
 [41:19] >> Peter Singer: Well, it's a somewhat similar question. The Kyoto Protocol will be implemented if Russia signs on. That's now the crucial matter. And it seemed until quite recently that Russia would sign, and then President Putin suggested, well, maybe they were having some second thoughts about this, and they would study it further. I still hope that they will. But, again, I can't really say.
@@ -298,7 +298,7 @@
 [42:22] So, there are other steps we can take even if the protocol is not formally implemented. But I do think it would be desirable for it to be formally implemented, and I also think we must move beyond it to a more global treaty which, as I say, includes the developing nations, but on a fair basis.
 
 
-[42:44] >> Moderador/a (nombre desconocido): What do you propose to reduce global air pollution?
+[42:44] >> Moderador/a: What do you propose to reduce global air pollution?
 
 
 [42:49] >> Peter Singer: I think that ultimately we need to be less wasteful in terms of our use of energy, and certainly we need to try to move towards more energy-efficient methods. But, you know, I'm still astonished, living in the United States, about how much wastage there is. We see more and more people driving these large SUVs, which are less fuel-efficient than smaller cars.
@@ -307,7 +307,7 @@
 [43:21] Repeatedly, I walk into buildings in summer where, you know, although it's very hot outside, the building is so cold inside that I need to wear a jacket; I'm not comfortable just in a shirt. I think there are a lot of things that can be done on local levels to simply reduce wastage, and that will help, although it's not going to solve the whole problem.
 
 
-[43:44] >> Moderador/a (nombre desconocido): What do you recommend for including the poorest 10% of the population into the global economy?
+[43:44] >> Moderador/a: What do you recommend for including the poorest 10% of the population into the global economy?
 
 
 [43:50] >> Peter Singer: Well, I recommend, obviously, that we accept whatever they produce without tariffs against it. That's one step. But it is also very important that the developed nations wind back their subsidies, which make it hard for them to compete.
@@ -322,7 +322,7 @@
 [44:50] And that means that millions of farmers in poor countries, in Africa, like Burkina Faso and Mali and so on, are unable to sell their cotton, because, although they produce more cheaply than the United States, they don't get huge subsidies, and the American cotton farmers can sell below their prices. So, winding back those subsidies is a very major issue.
 
 
-[45:14] >> Moderador/a (nombre desconocido): Are your proposed ethics Western-oriented, or maybe applicable to other cultures, societies that do not embrace Western ideas and values? How have your proposals impacted other cultures?
+[45:14] >> Moderador/a: Are your proposed ethics Western-oriented, or maybe applicable to other cultures, societies that do not embrace Western ideas and values? How have your proposals impacted other cultures?
 
 
 [45:29] >> Peter Singer: I don't think that the proposals I have are distinctively Western. Although, of course, it's true that, since I have grown up in a Western society, since I don't speak any non-Western language, obviously my orientation is somewhat Western. But I have read in translation ethical classics from China, for example, from India, from a number of non-Western cultures.
@@ -337,7 +337,7 @@
 [46:46] But it doesn't actually come out of Buddhism. It comes out of, I think, universal ethical standards, a kind of application of reason, which is something that is universal to humans, and to some basic moral principles. So, you know, yes, of course there are differences between cultures in specific ways, but I think underlying those differences, at a more fundamental level, we have some common principles that we can use to develop, if you like, a universal ethic.
 
 
-[47:21] >> Moderador/a (nombre desconocido): Considering the extinction processes caused by human beings, do you think it's important to include the concept of animal rights in educational programs?
+[47:21] >> Moderador/a: Considering the extinction processes caused by human beings, do you think it's important to include the concept of animal rights in educational programs?
 
 
 [47:31] >> Peter Singer: Yes, I would certainly like to see issues about the ethical treatment of animals included in educational programs. Whether we talk about animal rights, or whether we talk about the interests of animals and the need to give them equal consideration, whatever interests they have, I think in some way the question of the moral status of animals should be included in educational programs. And that's, you know, partly simply because I think it's an important issue.
@@ -349,13 +349,13 @@
 [48:19] So I think, in particular, any students in areas where animals are likely to be used should have the opportunity to discuss the ethics of the use of animals, to make objections if they don't wish to participate, to have conscientious alternatives to those practices, and to be simply more aware of the fact that they're treating other sentient beings in ways that can harm them.
 
 
-[48:48] >> Moderador/a (nombre desconocido): What role should our intuitions play in moral judgment?
+[48:48] >> Moderador/a: What role should our intuitions play in moral judgment?
 
 
 [48:54] >> Peter Singer: Institutions or intuitions?
 
 
-[48:57] >> Moderador/a (nombre desconocido): Intuitions, yes, sorry.
+[48:57] >> Moderador/a: Intuitions, yes, sorry.
 
 
 [48:59] >> Peter Singer: Okay, thank you. I think that we all grow up with certain moral intuitions. We grow up with a kind of instinctive sense of what's right and what's wrong. And we cannot abandon that completely; it must continue to play a role in any person's ethical life.
@@ -373,13 +373,13 @@
 [50:38] I think some of our attitudes to animals are also still based on prejudices. I think some of our intuitions about questions of life and death in health care are based on intuitions that come from an earlier period of time, when we did not have the technology to keep people alive who were very sick and were suffering from a very poor quality of life. So, I think, you know, intuitions are a starting point, but they are not the end point. They are something for us to get beyond when we reflect and think a little bit more.
 
 
-[51:13] >> Moderador/a (nombre desconocido): How long do you think it would take for the developed nations to follow the example of Iceland's hydrogen-oriented economy?
+[51:13] >> Moderador/a: How long do you think it would take for the developed nations to follow the example of Iceland's hydrogen-oriented economy?
 
 
 [51:21] >> Peter Singer: I'm sorry, I didn't catch the last bit.
 
 
-[51:22] >> Moderador/a (nombre desconocido): To take the example of Iceland's hydrogen-oriented economy. Hydrogen-oriented economy. Iceland. Hydrogen economy.
+[51:22] >> Moderador/a: To take the example of Iceland's hydrogen-oriented economy. Hydrogen-oriented economy. Iceland. Hydrogen economy.
 
 
 [51:38] >> Peter Singer: All right, the hydrogen economy. Sorry, okay, I didn't get all of that.
@@ -391,7 +391,7 @@
 [51:44] >> Peter Singer: Sorry, thank you. Look, again, this is a question that's a little bit outside my expertise. I do not really know enough about the technical aspects of that question. I hope that this will come; obviously, it has many possible benefits, but I just can't say how long that will take.
 
 
-[52:06] >> Moderador/a (nombre desconocido): Our senses are under constant attack by the advertising industry, which pushes us to consume even more stuff that we don't even need. Also, if this consumption were to stop, we are told, recession and depression would ensue. What is the solution to this dilemma of the attacks of advertising?
+[52:06] >> Moderador/a: Our senses are under constant attack by the advertising industry, which pushes us to consume even more stuff that we don't even need. Also, if this consumption were to stop, we are told, recession and depression would ensue. What is the solution to this dilemma of the attacks of advertising?
 
 
 [52:26] >> Peter Singer: What is the solution to that dilemma? Yeah, it's a really difficult question, I think. And I think the influence of commercially motivated thought on us is a serious problem, and it's very hard to get away from it. I mean, in the long run, I think, if we have a more educated population, people will perhaps be able to think for themselves more, but it's hard to get there, and commercial interests are very strong.
@@ -409,7 +409,7 @@
 [54:01] Even if we get more educated, we are still going to have a lot of pressure on us to consume more, and we just have to hope that groups who are fighting in the opposite direction will become stronger and will be able to have their voice heard, so that it becomes a counterweight to that commercial information.
 
 
-[54:23] >> Moderador/a (nombre desconocido): How ethical was it for President Bush to eliminate much of his pollution reduction policies, and his lack of interest in the Kyoto Protocol?
+[54:23] >> Moderador/a: How ethical was it for President Bush to eliminate much of his pollution reduction policies, and his lack of interest in the Kyoto Protocol?
 
 
 [54:32] >> Peter Singer: Well, I think I've already talked about that. I think there is no ethical justification at all for the United States to continue to be the world's worst polluter on a per capita basis. And for the United States to spurn the Kyoto Protocol was, I think, a completely unethical and indefensible step.
@@ -418,7 +418,7 @@
 [54:54] And, despite a bit of rhetoric about voluntary movement towards more efficient production, very little has actually happened. So, I think the rhetoric is not the reality, and the United States is being an unethical global citizen on this issue.
 
 
-[55:15] >> Moderador/a (nombre desconocido): This question is about teaching. Some topics that deal with ethical issues are quite controversial and may cause a big argument or a fight in a classroom. As a professor of bioethics, how do you recommend dealing with these types of issues while teaching ethics?
+[55:15] >> Moderador/a: This question is about teaching. Some topics that deal with ethical issues are quite controversial and may cause a big argument or a fight in a classroom. As a professor of bioethics, how do you recommend dealing with these types of issues while teaching ethics?
 
 
 [55:30] >> Peter Singer: Well, I make it clear to my students at the beginning of the course that we are here to think critically about ethics, and that means thinking critically about some things that might be cherished beliefs for you, for the students. So, beliefs that you think are important, that you have perhaps never questioned or criticized before, are going to be questioned if you're attending one of my courses.
@@ -430,13 +430,13 @@
 [56:32] So, I hope that by doing that I get students to see that, although what I'm saying may be controversial or provocative, or what other students say in discussion, for example, they are free to work out their own views and to develop their own views. And as long as they can defend them well, as long as they can show that they're aware of objections to those views, and show how they would answer those objections, they can get the highest grade in the course; there's nothing stopping them. I think in that atmosphere we've had good discussions, without suffering from the fact that the issues are provocative.
 
 
-[57:10] >> Moderador/a (nombre desconocido): Question from Campus Chiapas. In order to arrive at an optimal state of ethics on a microeconomic scale, don't you believe there should be a solid foundation in every individual? If so, how do we build that foundation?
+[57:10] >> Moderador/a: Question from Campus Chiapas. In order to arrive at an optimal state of ethics on a microeconomic scale, don't you believe there should be a solid foundation in every individual? If so, how do we build that foundation?
 
 
 [57:23] >> Peter Singer: I'm sorry, what kind of foundation?
 
 
-[57:26] >> Moderador/a (nombre desconocido): Solid.
+[57:26] >> Moderador/a: Solid.
 
 
 [57:27] >> Peter Singer: Solid? Solid foundation? Well, I think that everyone has within them a capacity to think ethically and act ethically. When I say everyone, you know, maybe that's a bit of an exaggeration. There are a few psychopaths, perhaps, who simply do not have the kind of empathy with their fellows that most of us have. But these are, you know, rare cases. They can be very damaging, they can do enormous destruction and damage; but the overwhelming majority of human beings, I think, have within them the capacity to act ethically.
@@ -451,7 +451,7 @@
 [58:50] So, I believe that, on the whole, there is enough of a foundation in all of us to build up a world which is a better world ethically than the one we have now.
 
 
-[59:03] >> Moderador/a (nombre desconocido): A question from Campus Hidalgo. What do you think about the concept of preventive war from an ethical point of view?
+[59:03] >> Moderador/a: A question from Campus Hidalgo. What do you think about the concept of preventive war from an ethical point of view?
 
 
 [59:12] >> Peter Singer: Yes, this question relates to what I was saying earlier when I talked about the situation in Iraq. I am not opposed to the idea of preventive war in principle, because I judge actions by their consequences. I could accept that, if there were a situation where a preventive war would clearly prevent a larger war that would have many more casualties, then I could accept the idea of preventive war.
@@ -472,7 +472,7 @@
 [1:01:07] Well, no; but that's because I think we should support and strengthen a global authority that alone is regarded as having the moral authority to authorize a preventive war, not any individual nation that feels that it's threatened.
 
 
-[1:01:28] >> Moderador/a (nombre desconocido): If animals have rights, are they then moral beings?
+[1:01:28] >> Moderador/a: If animals have rights, are they then moral beings?
 
 
 [1:01:32] >> Peter Singer: No. I don't think that only moral beings have rights. If we thought that only moral beings have rights, we would have to say that small children don't have rights, because they're not moral beings when they're very young; that people with intellectual disabilities don't have rights, because they're also not moral beings.
